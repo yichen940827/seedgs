@@ -466,6 +466,21 @@ def classify_gemini_error(msg: str) -> str | None:
     return None
 
 
+def classify_groq_error(msg: str) -> tuple[str | None, float | None]:
+    """Groq 錯誤分類：(種類, 建議等待秒數)。種類：daily、minute、unavailable、missing（模型不存在／下架）、None（其他）。"""
+    wait = None
+    m = re.search(r"try again in\s*(?:(\d+)h)?\s*(?:(\d+)m)?\s*(?:([\d.]+)s)?", msg, re.I)
+    if m and any(m.groups()):
+        wait = int(m.group(1) or 0) * 3600 + int(m.group(2) or 0) * 60 + float(m.group(3) or 0)
+    if "429" in msg or "rate_limit" in msg.lower():
+        return ("daily" if re.search(r"per day|\bTPD\b|\bRPD\b|daily", msg, re.I) else "minute"), wait
+    if re.search(r"model_not_found|decommissioned|does not exist|404", msg, re.I):
+        return "missing", None
+    if re.search(r"\b50[0-4]\b|over capacity|service unavailable|internal server", msg, re.I):
+        return "unavailable", wait
+    return None, None
+
+
 def next_quota_reset(now: dt.datetime | None = None) -> float:
     """Gemini 每日額度在太平洋時間午夜重置（台灣時間 16:00 或 15:00）。回傳下一次重置的 timestamp。"""
     from zoneinfo import ZoneInfo
@@ -485,12 +500,13 @@ class LLM:
         self.chat_model = _secret("GEMINI_MODEL", config.DEFAULT_CHAT_MODEL)
         self.embed_model = _secret("GEMINI_EMBED_MODEL", config.DEFAULT_EMBED_MODEL)
         # Groq 備援（只用來產生文字；嵌入一律用 Gemini）。金鑰只從 secrets／環境變數讀，不寫進程式或檔案。
-        self.groq_model = _secret("GROQ_MODEL", config.GROQ_MODEL)
+        override = _secret("GROQ_MODELS")
+        self.groq_models = [m.strip() for m in override.split(",") if m.strip()] if override else list(config.GROQ_MODELS)
         self._groq_key = _secret("GROQ_API_KEY") or None
         self._groq = None
-        self.gemini_blocked_until = 0.0   # 這個時間之前直接用 Groq，不先撞 Gemini
-        self.gemini_block_reason = ""
-        self._local = threading.local()   # 每個執行緒（網站的每個請求）各自記錄「這次用了哪個模型」
+        self.blocked_until: dict[str, float] = {}   # 每一層（如「Groq openai/gpt-oss-120b」）在這個時間之前直接跳過
+        self.block_reasons: dict[str, str] = {}
+        self._local = threading.local()             # 每個執行緒（網站的每個請求）各自記錄「這次用了哪個模型」
 
     @property
     def groq_available(self) -> bool:
@@ -500,6 +516,30 @@ class LLM:
     def last_model(self) -> str | None:
         """最近一次 _generate 實際使用的模型（狀態列顯示用）。"""
         return getattr(self._local, "model", None)
+
+    @property
+    def last_note(self) -> str:
+        """最近一次 _generate 跳過了哪些層、為什麼（狀態列顯示用）。"""
+        return getattr(self._local, "note", "")
+
+    def layers(self) -> list[tuple[str, str]]:
+        """備援順序：Gemini → GROQ_MODELS 依序（沒有 GROQ_API_KEY 時只有 Gemini）。"""
+        return [("Gemini", self.chat_model)] + ([("Groq", m) for m in self.groq_models] if self._groq_key else [])
+
+    def _block(self, label: str, kind: str, wait: float | None):
+        now = time.time()
+        if kind == "daily" and label.startswith("Gemini"):
+            until, what = next_quota_reset(), "今日額度用完"
+        elif kind == "daily":
+            until, what = now + (wait or 3600), "每日額度用完"
+        elif kind == "minute":
+            until, what = now + (wait or 60), "每分鐘上限"
+        elif kind == "missing":
+            until, what = now + 86400, "模型不存在或已下架"
+        else:
+            until, what = now + (wait or 60), "暫時無法回應"
+        self.blocked_until[label] = until
+        self.block_reasons[label] = f"{label} {what}（{dt.datetime.fromtimestamp(until).strftime('%m/%d %H:%M')} 後再試）"
 
     # 遇到流量限制（429）或暫時性錯誤時自動重試（嵌入用；產生文字改由 _generate 處理備援）
     def _retry(self, fn, tries: int = 4):
@@ -543,10 +583,11 @@ class LLM:
     def _groq_client(self):
         if self._groq is None:
             from groq import Groq
-            self._groq = Groq(api_key=self._groq_key, timeout=90, max_retries=2)
+            # max_retries=0：SDK 預設遇到 429 會自己等 retry-after 再重試（網頁就會卡住）；改由 _generate 直接換下一層
+            self._groq = Groq(api_key=self._groq_key, timeout=90, max_retries=0)
         return self._groq
 
-    def _groq_generate(self, prompt: str, system: str, schema=None, temperature: float = 0.2):
+    def _groq_generate(self, model: str, prompt: str, system: str, schema=None, temperature: float = 0.2):
         """Groq 備援。需要結構化輸出時用 JSON 模式，並用 pydantic 驗證；不符合格式就附錯誤重試一次。"""
         from pydantic import ValidationError
         sys_msg, kwargs = system, {}
@@ -558,7 +599,7 @@ class LLM:
         for attempt in range(2):
             try:
                 resp = self._groq_client().chat.completions.create(
-                    model=self.groq_model, messages=messages, temperature=temperature, **kwargs)
+                    model=model, messages=messages, temperature=temperature, **kwargs)
                 text = (resp.choices[0].message.content or "").strip()
             except Exception as e:  # noqa: BLE001
                 if schema is None or "json_validate_failed" not in str(e) or attempt == 1:
@@ -578,36 +619,30 @@ class LLM:
         raise RuntimeError("Groq 沒有回傳符合格式的 JSON")
 
     def _generate(self, prompt: str, system: str, schema=None, temperature: float = 0.2):
-        """先用 Gemini；遇到 429（每日或每分鐘額度）或持續 503 時改用 Groq，不等待。
-        每日額度用完：到下一次重置前都直接用 Groq；每分鐘上限：之後 60 秒直接用 Groq。"""
-        if time.time() >= self.gemini_blocked_until:
+        """依 layers() 的順序嘗試：Gemini → Groq gpt-oss-120b → Groq gpt-oss-20b。
+        某一層遇到額度不足（429）、暫時無法回應或模型下架，就封鎖那一層一段時間並立刻換下一層，不等待。"""
+        tried = []
+        for provider, model in self.layers():
+            label = f"{provider} {model}"
+            if time.time() < self.blocked_until.get(label, 0):
+                tried.append(self.block_reasons.get(label, f"{label} 暫停使用"))
+                continue
             try:
-                out = self._gemini_generate(prompt, system, schema, temperature)
-                self._local.model = f"Gemini {self.chat_model}"
-                return out
+                if provider == "Gemini":
+                    out = self._gemini_generate(prompt, system, schema, temperature)
+                else:
+                    out = self._groq_generate(model, prompt, system, schema, temperature)
             except Exception as e:  # noqa: BLE001
-                kind = classify_gemini_error(str(e))
+                kind, wait = (classify_gemini_error(str(e)), None) if provider == "Gemini" else classify_groq_error(str(e))
                 if kind is None:
                     raise
-                if not self.groq_available:
-                    what = {"daily": "今天的額度用完了", "minute": "每分鐘的次數用完了", "unavailable": "暫時無法回應"}[kind]
-                    raise RuntimeError(f"Gemini {self.chat_model} {what}，而且沒有設定 GROQ_API_KEY 備援。"
-                                       "請稍後再試，或在 Streamlit secrets／環境變數設定 GROQ_API_KEY。") from e
-                if kind == "daily":
-                    self.gemini_blocked_until = next_quota_reset()
-                    reset = dt.datetime.fromtimestamp(self.gemini_blocked_until).strftime("%m/%d %H:%M")
-                    self.gemini_block_reason = f"Gemini 今日額度用完（{reset} 重置），已改用備援"
-                elif kind == "minute":
-                    self.gemini_blocked_until = time.time() + 60
-                    self.gemini_block_reason = "Gemini 每分鐘次數用完，1 分鐘內改用備援"
-                else:
-                    self.gemini_blocked_until = time.time() + 60
-                    self.gemini_block_reason = "Gemini 暫時無法回應，1 分鐘內改用備援"
-        if not self.groq_available:
-            raise RuntimeError(f"{self.gemini_block_reason}，但沒有設定 GROQ_API_KEY。")
-        out = self._groq_generate(prompt, system, schema, temperature)
-        self._local.model = f"Groq {self.groq_model}"
-        return out
+                self._block(label, kind, wait)
+                tried.append(self.block_reasons[label])
+                continue
+            self._local.model, self._local.note = label, "；".join(tried)
+            return out
+        hint = "" if self._groq_key else "（沒有設定 GROQ_API_KEY，無法使用 Groq 備援）"
+        raise RuntimeError("所有回答模型都暫時無法使用：" + "；".join(tried) + hint + "。請稍後再試。")
 
     def parse_query(self, text: str) -> ParsedQuery:
         system = (

@@ -927,7 +927,7 @@ def test_kb_insufficient_answer_passes_checks():
 
 import time as _time  # noqa: E402
 
-from sdg.llm import classify_gemini_error, next_quota_reset  # noqa: E402
+from sdg.llm import classify_gemini_error, classify_groq_error, next_quota_reset  # noqa: E402
 
 DAILY_429 = ("429 RESOURCE_EXHAUSTED. Quota exceeded for metric: generate_content_free_tier_requests, "
              "quotaId: GenerateRequestsPerDayPerProjectPerModel-FreeTier. Please retry in 33s.")
@@ -958,73 +958,127 @@ class _FakeGroq:
         return type("C", (), {"choices": [type("Ch", (), {"message": msg})()]})()
 
 
-def _fallback_llm(gemini_errors, groq_replies, groq_key="test-key"):
-    llm = LLM.__new__(LLM)
-    llm.client, llm.chat_model, llm.groq_model = _FakeGemini(gemini_errors), "gemini-x", "openai/gpt-oss-120b"
-    llm._groq_key, llm._groq = groq_key, _FakeGroq(groq_replies)
-    llm.gemini_blocked_until, llm.gemini_block_reason = 0.0, ""
+GROQ_TPD_429 = ("Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` on tokens per day (TPD): "
+                "Limit 200000, Used 199990. Please try again in 7m12.5s. type: tokens, code: rate_limit_exceeded")
+GROQ_RPM_429 = "Error code: 429 - Rate limit reached on requests per minute (RPM). Please try again in 2.1s."
+
+
+class _FakeGroqByModel(_FakeGroq):
+    """依模型回覆：errors[model] 是要丟出的錯誤（依序），沒有錯誤就回覆「<model> 回答」或指定的 JSON。"""
+    def __init__(self, errors=None, replies=None):
+        super().__init__([])
+        self.errors, self.by_model = {k: list(v) for k, v in (errors or {}).items()}, {k: list(v) for k, v in (replies or {}).items()}
+
+    def create(self, model, messages, temperature, **kw):
+        self.requests.append({"model": model, "messages": messages, **kw})
+        if self.errors.get(model):
+            raise RuntimeError(self.errors[model].pop(0))
+        content = self.by_model[model].pop(0) if self.by_model.get(model) else f"{model} 回答"
+        msg = type("M", (), {"content": content})()
+        return type("C", (), {"choices": [type("Ch", (), {"message": msg})()]})()
+
+
+def _fallback_llm(gemini_errors, groq=None, groq_key="test-key"):
     import threading
-    llm._local = threading.local()
+    llm = LLM.__new__(LLM)
+    llm.client, llm.chat_model = _FakeGemini(gemini_errors), "gemini-x"
+    llm.groq_models = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+    llm._groq_key, llm._groq = groq_key, (groq if groq is not None else _FakeGroqByModel())
+    llm.blocked_until, llm.block_reasons, llm._local = {}, {}, threading.local()
     return llm
 
 
-def test_classify_gemini_error():
+def test_classify_gemini_and_groq_errors():
     assert classify_gemini_error(DAILY_429) == "daily"
     assert classify_gemini_error(MINUTE_429) == "minute"
     assert classify_gemini_error("503 UNAVAILABLE. The model is overloaded") == "unavailable"
     assert classify_gemini_error("400 INVALID_ARGUMENT") is None
+    assert classify_groq_error(GROQ_TPD_429) == ("daily", 432.5)            # 7m12.5s
+    assert classify_groq_error(GROQ_RPM_429) == ("minute", 2.1)
+    assert classify_groq_error("Error code: 404 - model_not_found: llama-3.3-70b-versatile")[0] == "missing"
+    assert classify_groq_error("Error code: 400 - invalid request") == (None, None)
 
 
 def test_daily_quota_switches_to_groq_for_rest_of_session(monkeypatch):
     slept = []
     monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
-    llm = _fallback_llm([DAILY_429], ["groq 第一題", "groq 第二題"])
-    assert llm.plain_answer("Q1") == "groq 第一題" and llm.last_model == "Groq openai/gpt-oss-120b"
-    assert llm.plain_answer("Q2") == "groq 第二題"
-    assert llm.client.calls == 1                                  # 第二題沒有再先撞 Gemini
-    assert slept == [] and "今日額度用完" in llm.gemini_block_reason
-    assert llm.gemini_blocked_until == pytest.approx(next_quota_reset(), abs=5)   # 擋到下一次重置（太平洋時間午夜）
-    assert 0 < llm.gemini_blocked_until - _time.time() <= 86400
+    llm = _fallback_llm([DAILY_429])
+    assert llm.plain_answer("Q1") == "openai/gpt-oss-120b 回答" and llm.last_model == "Groq openai/gpt-oss-120b"
+    assert "Gemini gemini-x 今日額度用完" in llm.last_note
+    assert llm.plain_answer("Q2") == "openai/gpt-oss-120b 回答"
+    assert llm.client.calls == 1 and slept == []                  # 第二題沒有再先撞 Gemini，也沒有等待
+    assert llm.blocked_until["Gemini gemini-x"] == pytest.approx(next_quota_reset(), abs=5)
+
+
+def test_three_layers_each_quota_moves_to_next(monkeypatch):
+    slept = []
+    monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
+    groq = _FakeGroqByModel(errors={"openai/gpt-oss-120b": [GROQ_TPD_429]})
+    llm = _fallback_llm([DAILY_429], groq)
+    assert llm.plain_answer("Q") == "openai/gpt-oss-20b 回答" and llm.last_model == "Groq openai/gpt-oss-20b"
+    assert "Gemini gemini-x 今日額度用完" in llm.last_note and "Groq openai/gpt-oss-120b 每日額度用完" in llm.last_note
+    assert 400 < llm.blocked_until["Groq openai/gpt-oss-120b"] - _time.time() <= 433   # 依 Groq 給的 7m12.5s
+    assert [r["model"] for r in groq.requests] == ["openai/gpt-oss-120b", "openai/gpt-oss-20b"] and slept == []
+    llm.plain_answer("Q2")                                         # 前兩層都還在封鎖 → 直接用第三層
+    assert [r["model"] for r in groq.requests][-1] == "openai/gpt-oss-20b" and len(groq.requests) == 3
+
+
+def test_all_layers_exhausted_gives_clear_error(monkeypatch):
+    monkeypatch.setattr(_time, "sleep", lambda s: None)
+    groq = _FakeGroqByModel(errors={"openai/gpt-oss-120b": [GROQ_TPD_429], "openai/gpt-oss-20b": [GROQ_RPM_429]})
+    llm = _fallback_llm([DAILY_429], groq)
+    with pytest.raises(RuntimeError, match="所有回答模型都暫時無法使用") as e:
+        llm.plain_answer("Q")
+    assert "gpt-oss-120b 每日額度用完" in str(e.value) and "gpt-oss-20b 每分鐘上限" in str(e.value)
+
+
+def test_delisted_model_is_skipped():
+    groq = _FakeGroqByModel(errors={"openai/gpt-oss-120b": ["Error code: 404 - model_not_found"]})
+    llm = _fallback_llm([DAILY_429], groq)
+    assert llm.plain_answer("Q") == "openai/gpt-oss-20b 回答" and "模型不存在或已下架" in llm.last_note
 
 
 def test_minute_quota_uses_groq_without_waiting_then_gemini_again(monkeypatch):
     slept = []
     monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
-    llm = _fallback_llm([MINUTE_429], ["groq 回答"])
-    assert llm.plain_answer("Q") == "groq 回答" and slept == []   # 不等 30 秒
-    assert 0 < llm.gemini_blocked_until - _time.time() <= 60
-    llm.gemini_blocked_until = 0                                  # 一分鐘後
-    assert llm.plain_answer("Q") == "gemini 回答" and llm.last_model == "Gemini gemini-x"
+    llm = _fallback_llm([MINUTE_429])
+    assert llm.plain_answer("Q") == "openai/gpt-oss-120b 回答" and slept == []   # 不等 30 秒
+    assert 0 < llm.blocked_until["Gemini gemini-x"] - _time.time() <= 60
+    llm.blocked_until["Gemini gemini-x"] = 0                                     # 一分鐘後
+    assert llm.plain_answer("Q") == "gemini 回答" and llm.last_model == "Gemini gemini-x" and llm.last_note == ""
 
 
 def test_no_groq_key_gives_clear_error_without_hanging(monkeypatch):
     slept = []
     monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
-    llm = _fallback_llm([DAILY_429], [], groq_key=None)
+    llm = _fallback_llm([DAILY_429], groq_key=None)
     with pytest.raises(RuntimeError, match="GROQ_API_KEY"):
         llm.plain_answer("Q")
     assert slept == []
 
 
 def test_groq_structured_output_json_mode_with_retry():
-    llm = _fallback_llm([DAILY_429], ['{"sufficient": true, "answer": 1}',                       # 格式錯 → 重試一次
-                                      '{"sufficient": true, "answer": "日本 2.5% [JPN-08]。", "missing": ""}'])
+    groq = _FakeGroqByModel(replies={"openai/gpt-oss-120b": [
+        '{"sufficient": true, "answer": 1}',                                        # 格式錯 → 重試一次
+        '{"sufficient": true, "answer": "日本 2.5% [JPN-08]。", "missing": ""}']})
+    llm = _fallback_llm([DAILY_429], groq)
     ans = llm.kb_answer("日本失業率", [_doc("JPN-08", 8, "JPN", text="2.5%")])
     assert isinstance(ans, KBAnswer) and ans.answer.startswith("日本 2.5%")
-    first = llm._groq.requests[0]
+    first = groq.requests[0]
     assert first["response_format"] == {"type": "json_object"} and "JSON Schema" in first["messages"][0]["content"]
-    assert "不符合格式" in llm._groq.requests[1]["messages"][-1]["content"]
+    assert "不符合格式" in groq.requests[1]["messages"][-1]["content"]
 
 
 def test_groq_structured_output_gives_up_after_one_retry():
-    llm = _fallback_llm([DAILY_429], ["不是 JSON", "還是不是"])
+    groq = _FakeGroqByModel(replies={"openai/gpt-oss-120b": ["不是 JSON", "還是不是"]})
+    llm = _fallback_llm([DAILY_429], groq)
     with pytest.raises(RuntimeError, match="不符合格式"):
         llm.kb_answer("Q", [_doc("JPN-08", 8, "JPN")])
 
 
 def test_kb_result_records_model_used():
     class M(FakeKBLLM):
-        last_model, gemini_block_reason = "Groq openai/gpt-oss-120b", "Gemini 今日額度用完（12/21 16:00 重置），已改用備援"
+        last_model, last_note = "Groq openai/gpt-oss-120b", "Gemini gemini-x 今日額度用完（12/21 16:00 後再試）"
     res = kb.kb_answer_checked(M([KBAnswer(sufficient=False, answer="目前資料沒有足夠資訊回答這個問題。", missing="x")]),
                                "Q", [{"doc": _doc("G08-status", 8)}])
     assert res["model"].startswith("Groq") and "今日額度用完" in res["model_note"]

@@ -391,7 +391,7 @@ def kb_answer_checked(llm, question: str, hits: list[dict]) -> dict:
         ans.answer = normalize_citations(ans.answer)
         model = getattr(llm, "last_model", None)
         check, tries = answer_problems(ans, docs), 2
-    note = getattr(llm, "gemini_block_reason", "") if model and model.startswith("Groq") else ""
+    note = getattr(llm, "last_note", "")  # 這次跳過了哪些層、為什麼
     return {"answer": ans, "check": check, "tries": tries, "model": model, "model_note": note}
 
 

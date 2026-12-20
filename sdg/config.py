@@ -32,7 +32,9 @@ REPORT_TITLE = os.environ.get("SDG_REPORT_TITLE", "The Sustainable Development G
 # Gemini 模型（可用環境變數或 Streamlit secrets 覆寫）
 DEFAULT_CHAT_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_EMBED_MODEL = "gemini-embedding-001"
-GROQ_MODEL = "openai/gpt-oss-120b"   # Gemini 額度用完時的備援回答模型（金鑰 GROQ_API_KEY）
+# 備援回答模型（金鑰 GROQ_API_KEY）：Gemini → 依序嘗試下列 Groq 模型，每一層額度不足就換下一層。
+# 模型名稱要先用 groq 的 models.list() 確認仍可用（llama-3.3-70b-versatile 已下架）。可用 secrets 的 GROQ_MODELS（逗號分隔）覆寫。
+GROQ_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
 EMBED_DIM = 768
 # 免費額度：嵌入每分鐘 100 次（每段文字算 1 次）。每批 50 段、批次間隔 32 秒 → 任一分鐘最多 100 次。
 # 付費方案可用環境變數 EMBED_PAUSE=0 取消等待。

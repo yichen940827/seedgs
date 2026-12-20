@@ -289,7 +289,7 @@ EXAMPLES = [("🗾 國家現況", "日本的失業率現況如何？"),
 
 def render_model(res: dict):
     if res.get("model"):
-        st.caption(f"🧠 回答模型：{res['model']}" + (f"（{res['model_note']}）" if res.get("model_note") else ""))
+        st.caption(f"🧠 回答模型：{res['model']}" + (f"｜已跳過：{res['model_note']}" if res.get("model_note") else ""))
 
 
 def render_status(res: dict):
