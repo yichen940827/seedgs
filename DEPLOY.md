@@ -37,6 +37,7 @@
 4. 打開「Advanced settings」→ Secrets 貼上：
    ```
    GEMINI_API_KEY = "你的金鑰"
+   GROQ_API_KEY = "你的 Groq 金鑰"   # 備援：Gemini 額度用完時自動改用 Groq openai/gpt-oss-120b
    ```
 5. Deploy，等 2–3 分鐘
 
@@ -50,7 +51,7 @@
 | 症狀 | 處理 |
 |---|---|
 | AI 功能未啟用 | Secrets 沒設定或金鑰貼錯；改完到 App 選單按「Reboot」 |
-| 429 / RESOURCE_EXHAUSTED | 免費額度的每分鐘次數用完，等一分鐘再試 |
+| 429 / RESOURCE_EXHAUSTED | 有設定 GROQ_API_KEY 時會自動改用 Groq（狀態列會顯示）；沒有設定時，每分鐘次數用完等一分鐘、每日額度用完等到台灣時間 16:00 重置 |
 | 模型找不到（404 model not found） | 在 Secrets 加一行 `GEMINI_MODEL = "目前可用的 flash 模型名稱"` |
 | 建立知識庫失敗：下載 PDF 錯誤 | 手動下載聯合國報告 PDF，存成 `data/sdg_report.pdf` 上傳 |
 | 某個 SDG 沒有圖 | 跑 `scripts/check_indicators.py`，更換該 SDG 的指標代碼 |

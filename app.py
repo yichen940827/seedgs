@@ -287,10 +287,16 @@ EXAMPLES = [("🗾 國家現況", "日本的失業率現況如何？"),
             ("🌍 全球展望", "全球離 2030 年消除極端貧窮的目標還差多少？")]
 
 
+def render_model(res: dict):
+    if res.get("model"):
+        st.caption(f"🧠 回答模型：{res['model']}" + (f"（{res['model_note']}）" if res.get("model_note") else ""))
+
+
 def render_status(res: dict):
-    """引用檢查狀態列。"""
+    """引用檢查狀態列（含這次使用的回答模型）。"""
     ans, chk = res["answer"], res["check"]
     cite = chk["citation"]
+    render_model(res)
     if not ans.sufficient and not cite["cited"]:
         st.info(f"📭 資料不足：{ans.missing or '取回的文件無法回答這個問題'}")
         return
@@ -334,7 +340,8 @@ def render_kb_result(res: dict):
         with c1:
             st.markdown("**🤖 純 LLM（沒有給任何文件）**")
             st.markdown(res["plain"])
-            st.caption("⚠️ 沒有查證：純 LLM 可能記錯數字、年份或來源，也無法標註出處。")
+            st.caption("⚠️ 沒有查證：純 LLM 可能記錯數字、年份或來源，也無法標註出處。"
+                       + (f"（模型：{res['plain_model']}）" if res.get("plain_model") else ""))
         box = c2
     else:
         box = st.container()

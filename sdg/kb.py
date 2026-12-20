@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 from . import config
-from .llm import fix_conversions, source_problems, strip_page_refs
+from .llm import fix_conversions, source_problems, strict_numbers, strip_page_refs
 
 REQUIRED_META = ["title", "goal", "type", "country", "source", "page", "source_url", "date", "document_type"]
 
@@ -349,13 +349,26 @@ def strip_citations(text: str) -> str:
     return _CITE.sub("", text)
 
 
+_CITE_AFTER_STOP = re.compile(r"([。！？])\s*((?:\[[A-Z]{1,3}\d{0,2}-[0-9a-z]+\]\s*)+)")
+
+
+def normalize_citations(text: str) -> str:
+    """把寫在句號「後面」的引用移回所屬的句子：「…進步。[G07-status] 全球…」→「…進步 [G07-status]。全球…」。只搬位置，不改內容。"""
+    return _CITE_AFTER_STOP.sub(lambda m: " " + m.group(2).strip() + m.group(1), text).strip()
+
+
 def answer_problems(ans, docs: list[dict]) -> dict:
     """回答的檢查：引用（只能引用取回的文件、每句有出處）＋數字（必須出現在引用文件的原文中）。"""
     ids = [d["doc_id"] for d in docs]
     cite = citation_check(ans.answer, ids) if ans.sufficient or _CITE.search(ans.answer) else \
         {"cited": [], "unknown": [], "uncited": [], "ok": True}
     used = [d for d in docs if d["doc_id"] in cite["cited"]] or docs
-    numbers = source_problems(strip_citations(ans.answer), " ".join(d["text"] for d in used))
+    source = " ".join(d["text"] for d in used)
+    clean = strip_citations(ans.answer)
+    numbers = source_problems(clean, source)
+    extra = strict_numbers(clean, source, extra_allowed=[d["metadata"]["goal"] for d in docs])
+    if extra:
+        numbers.append(f"文件中沒有的數字 {extra}（可能是自行計算的差值或加總）")
     return {"citation": cite, "numbers": numbers}
 
 
@@ -363,6 +376,8 @@ def kb_answer_checked(llm, question: str, hits: list[dict]) -> dict:
     """RAG 回答＋檢查；引用或數字有問題時附具體問題要求重寫一次。回傳 {answer, check, tries}。"""
     docs = [h["doc"] for h in hits]
     ans = llm.kb_answer(question, docs)
+    ans.answer = normalize_citations(ans.answer)
+    model = getattr(llm, "last_model", None)
     check, tries = answer_problems(ans, docs), 1
     feedback = []
     if check["citation"]["unknown"]:
@@ -373,8 +388,11 @@ def kb_answer_checked(llm, question: str, hits: list[dict]) -> dict:
         feedback.append("數字和文件原文對不上：" + "；".join(check["numbers"]))
     if feedback:
         ans = llm.kb_answer(question, docs, feedback="；".join(feedback))
+        ans.answer = normalize_citations(ans.answer)
+        model = getattr(llm, "last_model", None)
         check, tries = answer_problems(ans, docs), 2
-    return {"answer": ans, "check": check, "tries": tries}
+    note = getattr(llm, "gemini_block_reason", "") if model and model.startswith("Groq") else ""
+    return {"answer": ans, "check": check, "tries": tries, "model": model, "model_note": note}
 
 
 def ask(llm, index: dict, question: str, k: int, goals_cfg: list[dict], countries_cfg: dict,
@@ -387,6 +405,7 @@ def ask(llm, index: dict, question: str, k: int, goals_cfg: list[dict], countrie
            "prompt": build_prompt_preview(question, hits), **kb_answer_checked(llm, question, hits)}
     if with_plain:
         res["plain"] = llm.plain_answer(question)
+        res["plain_model"] = getattr(llm, "last_model", None)
     return res
 
 

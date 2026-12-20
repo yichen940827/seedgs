@@ -921,3 +921,126 @@ def test_kb_insufficient_answer_passes_checks():
     fake = FakeKBLLM([KBAnswer(sufficient=False, answer="目前資料沒有足夠資訊回答這個問題。", missing="沒有巴西的文件")])
     res = kb.kb_answer_checked(fake, "巴西失業率", hits)
     assert res["tries"] == 1 and res["check"]["citation"]["ok"] and res["answer"].missing == "沒有巴西的文件"
+
+
+# ================================================================ Groq 備援（假的 Gemini／Groq，不連網）
+
+import time as _time  # noqa: E402
+
+from sdg.llm import classify_gemini_error, next_quota_reset  # noqa: E402
+
+DAILY_429 = ("429 RESOURCE_EXHAUSTED. Quota exceeded for metric: generate_content_free_tier_requests, "
+             "quotaId: GenerateRequestsPerDayPerProjectPerModel-FreeTier. Please retry in 33s.")
+MINUTE_429 = "429 RESOURCE_EXHAUSTED. quotaId: GenerateRequestsPerMinutePerProjectPerModel-FreeTier. Please retry in 33s."
+
+
+class _FakeGemini:
+    def __init__(self, errors):
+        self.errors, self.calls = list(errors), 0
+        self.models = self
+
+    def generate_content(self, model, contents, config):
+        self.calls += 1
+        if self.errors:
+            raise RuntimeError(self.errors.pop(0))
+        return type("R", (), {"text": "gemini 回答", "parsed": None})()
+
+
+class _FakeGroq:
+    def __init__(self, replies):
+        self.replies, self.requests = list(replies), []
+        self.chat = self
+        self.completions = self
+
+    def create(self, model, messages, temperature, **kw):
+        self.requests.append({"model": model, "messages": messages, **kw})
+        msg = type("M", (), {"content": self.replies.pop(0)})()
+        return type("C", (), {"choices": [type("Ch", (), {"message": msg})()]})()
+
+
+def _fallback_llm(gemini_errors, groq_replies, groq_key="test-key"):
+    llm = LLM.__new__(LLM)
+    llm.client, llm.chat_model, llm.groq_model = _FakeGemini(gemini_errors), "gemini-x", "openai/gpt-oss-120b"
+    llm._groq_key, llm._groq = groq_key, _FakeGroq(groq_replies)
+    llm.gemini_blocked_until, llm.gemini_block_reason = 0.0, ""
+    import threading
+    llm._local = threading.local()
+    return llm
+
+
+def test_classify_gemini_error():
+    assert classify_gemini_error(DAILY_429) == "daily"
+    assert classify_gemini_error(MINUTE_429) == "minute"
+    assert classify_gemini_error("503 UNAVAILABLE. The model is overloaded") == "unavailable"
+    assert classify_gemini_error("400 INVALID_ARGUMENT") is None
+
+
+def test_daily_quota_switches_to_groq_for_rest_of_session(monkeypatch):
+    slept = []
+    monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
+    llm = _fallback_llm([DAILY_429], ["groq 第一題", "groq 第二題"])
+    assert llm.plain_answer("Q1") == "groq 第一題" and llm.last_model == "Groq openai/gpt-oss-120b"
+    assert llm.plain_answer("Q2") == "groq 第二題"
+    assert llm.client.calls == 1                                  # 第二題沒有再先撞 Gemini
+    assert slept == [] and "今日額度用完" in llm.gemini_block_reason
+    assert llm.gemini_blocked_until == pytest.approx(next_quota_reset(), abs=5)   # 擋到下一次重置（太平洋時間午夜）
+    assert 0 < llm.gemini_blocked_until - _time.time() <= 86400
+
+
+def test_minute_quota_uses_groq_without_waiting_then_gemini_again(monkeypatch):
+    slept = []
+    monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
+    llm = _fallback_llm([MINUTE_429], ["groq 回答"])
+    assert llm.plain_answer("Q") == "groq 回答" and slept == []   # 不等 30 秒
+    assert 0 < llm.gemini_blocked_until - _time.time() <= 60
+    llm.gemini_blocked_until = 0                                  # 一分鐘後
+    assert llm.plain_answer("Q") == "gemini 回答" and llm.last_model == "Gemini gemini-x"
+
+
+def test_no_groq_key_gives_clear_error_without_hanging(monkeypatch):
+    slept = []
+    monkeypatch.setattr(_time, "sleep", lambda s: slept.append(s))
+    llm = _fallback_llm([DAILY_429], [], groq_key=None)
+    with pytest.raises(RuntimeError, match="GROQ_API_KEY"):
+        llm.plain_answer("Q")
+    assert slept == []
+
+
+def test_groq_structured_output_json_mode_with_retry():
+    llm = _fallback_llm([DAILY_429], ['{"sufficient": true, "answer": 1}',                       # 格式錯 → 重試一次
+                                      '{"sufficient": true, "answer": "日本 2.5% [JPN-08]。", "missing": ""}'])
+    ans = llm.kb_answer("日本失業率", [_doc("JPN-08", 8, "JPN", text="2.5%")])
+    assert isinstance(ans, KBAnswer) and ans.answer.startswith("日本 2.5%")
+    first = llm._groq.requests[0]
+    assert first["response_format"] == {"type": "json_object"} and "JSON Schema" in first["messages"][0]["content"]
+    assert "不符合格式" in llm._groq.requests[1]["messages"][-1]["content"]
+
+
+def test_groq_structured_output_gives_up_after_one_retry():
+    llm = _fallback_llm([DAILY_429], ["不是 JSON", "還是不是"])
+    with pytest.raises(RuntimeError, match="不符合格式"):
+        llm.kb_answer("Q", [_doc("JPN-08", 8, "JPN")])
+
+
+def test_kb_result_records_model_used():
+    class M(FakeKBLLM):
+        last_model, gemini_block_reason = "Groq openai/gpt-oss-120b", "Gemini 今日額度用完（12/21 16:00 重置），已改用備援"
+    res = kb.kb_answer_checked(M([KBAnswer(sufficient=False, answer="目前資料沒有足夠資訊回答這個問題。", missing="x")]),
+                               "Q", [{"doc": _doc("G08-status", 8)}])
+    assert res["model"].startswith("Groq") and "今日額度用完" in res["model_note"]
+
+
+
+def test_normalize_citations_moves_citation_before_stop():
+    assert kb.normalize_citations("全球普及率從87%到92%。[G07-status] 2030 年 92.5%。[G07-2030]") == \
+        "全球普及率從87%到92% [G07-status]。2030 年 92.5% [G07-2030]。"
+    clustered = "日本在 2024 年的失業率為 2.5%。近五年失業率由 2.35% 上升。[JPN-08][JPN-08]"   # 集中在最後 → 前一句仍然沒有引用
+    assert not kb.citation_check(kb.normalize_citations(clustered), ["JPN-08"])["ok"]
+
+
+def test_strict_numbers_catch_self_computed_difference():
+    hits = [{"doc": _doc("G07-status", 7, text="全球電力普及率從87%增長到92%（p.24）。")}]
+    bad = KBAnswer(sufficient=True, answer="普及率從87%到92% [G07-status]。提升了約5個百分點 [G07-status]。", missing="")
+    good = KBAnswer(sufficient=True, answer="SDG 7 的普及率從87%到92% [G07-status]。", missing="")
+    assert any("5.0" in p for p in kb.answer_problems(bad, [h["doc"] for h in hits])["numbers"])
+    assert kb.answer_problems(good, [h["doc"] for h in hits])["numbers"] == []   # SDG 編號允許
