@@ -1098,3 +1098,62 @@ def test_strict_numbers_catch_self_computed_difference():
     good = KBAnswer(sufficient=True, answer="SDG 7 的普及率從87%到92% [G07-status]。", missing="")
     assert any("5.0" in p for p in kb.answer_problems(bad, [h["doc"] for h in hits])["numbers"])
     assert kb.answer_problems(good, [h["doc"] for h in hits])["numbers"] == []   # SDG 編號允許
+
+
+# ================================================================ 我的永續筆記（分類、去重、Markdown／JSON）
+
+import datetime as _dt  # noqa: E402
+
+from sdg import notebook  # noqa: E402
+
+GOAL_NAMES = {g["sdg"]: g["name"] for g in config.load_goals()}
+NOW = _dt.datetime(2026, 12, 21, 14, 32)
+
+
+def _data_note():
+    recs = [{"country": "Japan", "year": y, "value": v} for y, v in [(2016, 6.4), (2021, 8.8), (2022, None)]] + \
+           [{"country": "Korea, Rep.", "year": y, "value": v} for y, v in [(2016, 2.6), (2021, 3.6)]]
+    return notebook.make_note("data", 7, "日本、南韓｜再生能源占最終能源消費比例 2000–2024", "Japan 8.8%（2021）、Korea, Rep. 3.6%（2021）",
+                              data={"indicator": "再生能源占最終能源消費比例", "unit": "%", "code": "EG.FEC.RNEW.ZS",
+                                    "records": recs}, checked="數字來自世界銀行", now=NOW)
+
+
+def test_note_dedupe_and_remove():
+    a = _data_note()
+    notes, ok = notebook.add([], a)
+    notes, ok2 = notebook.add(notes, _data_note())            # 同一內容再按一次
+    assert ok and not ok2 and len(notes) == 1 and notebook.has(notes, a.id)
+    b = notebook.make_note("summary", 7, "AI 重點", "日本較高。", now=NOW)
+    notes, _ = notebook.add(notes, b)
+    assert len(notes) == 2 and notebook.remove(notes, a.id) == [b]
+
+
+def test_qa_note_sdg_classification():
+    assert notebook.qa_sdg([5, 7], [7, 7, 7]) == 5            # 問題提到的 SDG 優先
+    assert notebook.qa_sdg([], [8, 7, 7]) == 7                # 取回文件中最多的
+    assert notebook.qa_sdg([], [8, 7]) == 8                   # 同票取排名較前
+    assert notebook.qa_sdg([], []) == notebook.GENERAL        # 都沒有 → 綜合
+    counts = notebook.counts_by_sdg([_data_note(), notebook.make_note("qa", 0, "Q", "A", now=NOW)])
+    assert counts[7] == 1 and counts[notebook.GENERAL] == 1 and counts[1] == 0 and len(counts) == 18
+
+
+def test_markdown_export_grouped_by_sdg_with_table_and_sources():
+    qa = notebook.make_note("qa", 5, "日本和南韓的性別平等誰比較好？", "日本國會女性比例 10%①。",
+                            sources=[{"title": "日本 × SDG 5", "kind": "國家篇", "url": "https://data.worldbank.org/"}], now=NOW)
+    gen = notebook.make_note("reasons", 0, "可能原因", "可能是政策不同。", checked="AI 推論，未經查證", now=NOW)
+    md = notebook.to_markdown([qa, _data_note(), gen], GOAL_NAMES, now=NOW)
+    assert md.index("## SDG 5 性別平等") < md.index("## SDG 7 可負擔的潔淨能源") < md.index("## 綜合")
+    assert "| Japan | 2021 | 8.8% | +2.4（2016→2021） |" in md and "| Korea, Rep. | 2021 | 3.6% | +1（2016→2021） |" in md
+    assert "1. 日本 × SDG 5（國家篇｜https://data.worldbank.org/）" in md and "AI 推論，未經查證" in md
+    assert "世界銀行指標 EG.FEC.RNEW.ZS" in md
+
+
+def test_json_roundtrip_and_bad_import():
+    notes = [_data_note(), notebook.make_note("qa", 5, "Q", "A", now=NOW)]
+    back = notebook.from_json(notebook.to_json(notes))
+    assert [n.id for n in back] == [n.id for n in notes] and back[0].data["records"][2]["value"] is None
+    merged, added = notebook.merge(notes[:1], back)
+    assert added == 1 and len(merged) == 2
+    for bad in ["不是 JSON", '{"notes": [{"id": "x"}]}', b"\xff\xfe", '{"notes": [{"id":"x","type":"bad","sdg":1,"title":"t","text":"","created":""}]}']:
+        with pytest.raises(ValueError, match="檔案格式不對"):
+            notebook.from_json(bad)
