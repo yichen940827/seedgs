@@ -1,0 +1,22 @@
+{
+  "_note": "每項 SDG 的代表指標。candidates 依序嘗試，第一個有資料的代碼會被使用（世界銀行偶爾會更換代碼）。新增或更換指標只要改這個檔案。 keywords 用來辨識問題提到哪個 SDG（知識庫檢索優先搜對應文件）。",
+  "goals": [
+    {"sdg": 1, "name": "消除貧窮", "en": "No Poverty", "color": "#E5243B", "indicator": {"label": "極端貧窮人口比例（每日生活費低於國際貧窮線）", "unit": "%", "candidates": ["SI.POV.DDAY"], "higher_is_better": false}, "keywords": ["貧窮", "貧困", "極端貧窮", "社會保障", "poverty"]},
+    {"sdg": 2, "name": "消除飢餓", "en": "Zero Hunger", "color": "#DDA63A", "indicator": {"label": "營養不足人口比例", "unit": "%", "candidates": ["SN.ITK.DEFC.ZS"], "higher_is_better": false}, "keywords": ["飢餓", "營養", "糧食", "農業", "hunger"]},
+    {"sdg": 3, "name": "健康與福祉", "en": "Good Health and Well-being", "color": "#4C9F38", "indicator": {"label": "平均預期壽命", "unit": "歲", "candidates": ["SP.DYN.LE00.IN"], "higher_is_better": true}, "keywords": ["健康", "壽命", "死亡率", "疫苗", "醫療", "health"]},
+    {"sdg": 4, "name": "優質教育", "en": "Quality Education", "color": "#C5192D", "indicator": {"label": "小學完成率", "unit": "%", "candidates": ["SE.PRM.CMPT.ZS"], "higher_is_better": true}, "keywords": ["教育", "學校", "小學", "教師", "education"]},
+    {"sdg": 5, "name": "性別平等", "en": "Gender Equality", "color": "#FF3A21", "indicator": {"label": "國會女性席次比例", "unit": "%", "candidates": ["SG.GEN.PARL.ZS"], "higher_is_better": true}, "keywords": ["性別", "女性", "婦女", "國會女性", "gender"]},
+    {"sdg": 6, "name": "淨水與衛生", "en": "Clean Water and Sanitation", "color": "#26BDE2", "indicator": {"label": "可取得安全管理飲用水的人口比例", "unit": "%", "candidates": ["SH.H2O.SMDW.ZS"], "higher_is_better": true}, "keywords": ["飲用水", "衛生", "用水", "水資源", "sanitation"]},
+    {"sdg": 7, "name": "可負擔的潔淨能源", "en": "Affordable and Clean Energy", "color": "#FCC30B", "indicator": {"label": "再生能源占最終能源消費比例", "unit": "%", "candidates": ["EG.FEC.RNEW.ZS"], "higher_is_better": true}, "keywords": ["能源", "電力", "用電", "再生能源", "缺電", "沒有電", "無電", "energy"]},
+    {"sdg": 8, "name": "就業與經濟成長", "en": "Decent Work and Economic Growth", "color": "#A21942", "indicator": {"label": "失業率", "unit": "%", "candidates": ["SL.UEM.TOTL.ZS"], "higher_is_better": false}, "keywords": ["就業", "失業", "經濟成長", "童工", "勞動", "unemployment"]},
+    {"sdg": 9, "name": "產業創新與基礎建設", "en": "Industry, Innovation and Infrastructure", "color": "#FD6925", "indicator": {"label": "研發支出占 GDP 比例", "unit": "%", "candidates": ["GB.XPD.RSDV.GD.ZS"], "higher_is_better": true}, "keywords": ["產業", "創新", "研發", "基礎建設", "製造業", "innovation"]},
+    {"sdg": 10, "name": "減少不平等", "en": "Reduced Inequalities", "color": "#DD1367", "indicator": {"label": "吉尼係數（越高越不平等）", "unit": "", "candidates": ["SI.POV.GINI"], "higher_is_better": false}, "keywords": ["不平等", "吉尼", "難民", "歧視", "inequality"]},
+    {"sdg": 11, "name": "永續城市與社區", "en": "Sustainable Cities and Communities", "color": "#FD9D24", "indicator": {"label": "PM2.5 年平均暴露濃度", "unit": "μg/m³", "candidates": ["EN.ATM.PM25.MC.M3"], "higher_is_better": false}, "keywords": ["城市", "都市", "貧民窟", "空氣", "PM2.5", "cities"]},
+    {"sdg": 12, "name": "責任消費與生產", "en": "Responsible Consumption and Production", "color": "#BF8B2E", "indicator": {"label": "能源使用強度（每單位 GDP 的初級能源，代理指標）", "unit": "MJ/2017 PPP $", "candidates": ["EG.EGY.PRIM.PP.KD"], "higher_is_better": false}, "keywords": ["消費", "生產", "廢棄物", "浪費", "化石燃料補貼", "consumption"]},
+    {"sdg": 13, "name": "氣候行動", "en": "Climate Action", "color": "#3F7E44", "indicator": {"label": "人均二氧化碳排放量", "unit": "噸 CO₂e", "candidates": ["EN.GHG.CO2.PC.CE.AR5", "EN.ATM.CO2E.PC"], "higher_is_better": false}, "keywords": ["氣候", "碳排", "排放", "溫室氣體", "二氧化碳", "climate"]},
+    {"sdg": 14, "name": "保育海洋生態", "en": "Life Below Water", "color": "#0A97D9", "indicator": {"label": "海洋保護區占領海比例", "unit": "%", "candidates": ["ER.MRN.PTMR.ZS"], "higher_is_better": true}, "keywords": ["海洋", "漁業", "珊瑚", "海洋保護區", "ocean"]},
+    {"sdg": 15, "name": "保育陸域生態", "en": "Life on Land", "color": "#56C02B", "indicator": {"label": "森林覆蓋率", "unit": "%", "candidates": ["AG.LND.FRST.ZS"], "higher_is_better": true}, "keywords": ["森林", "陸域", "生物多樣性", "物種", "forest"]},
+    {"sdg": 16, "name": "和平正義與健全制度", "en": "Peace, Justice and Strong Institutions", "color": "#00689D", "indicator": {"label": "每十萬人蓄意殺人案件數", "unit": "件", "candidates": ["VC.IHR.PSRC.P5"], "higher_is_better": false}, "keywords": ["和平", "正義", "暴力", "貪腐", "謀殺", "peace"]},
+    {"sdg": 17, "name": "夥伴關係", "en": "Partnerships for the Goals", "color": "#19486A", "indicator": {"label": "網路使用人口比例", "unit": "%", "candidates": ["IT.NET.USER.ZS"], "higher_is_better": true}, "keywords": ["夥伴", "官方發展援助", "援助", "債務", "網路", "partnership"]}
+  ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.venv/
+.pytest_cache/
+data/sdg_report.pdf
+.DS_Store

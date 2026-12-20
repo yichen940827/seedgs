@@ -1,0 +1,3766 @@
+[
+ {
+  "doc_id": "G01-2030",
+  "text": "依據當前的發展軌跡，預計在 2030 年全球仍有約 9 % 的人口會生活在極端貧窮中（p.10）。",
+  "metadata": {
+   "title": "SDG 1 消除貧窮｜離 2030 還差多少（全球）",
+   "goal": 1,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    10
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G01-actions",
+  "text": "終結貧窮的進展需要針對生活在持續貧窮中的人們進行標竿投資（p.10）。各國政府與全球社群必須承諾擴大包容性經濟機會、強化社會保障體系（p.10）。必須應對持續將人們推入貧窮的力量，包含不平等、氣候衝擊、衝突與不斷上升的生活成本（p.10）。",
+  "metadata": {
+   "title": "SDG 1 消除貧窮｜報告建議（全球）",
+   "goal": 1,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    10
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G01-gaps",
+  "text": "社會保障涵蓋範圍在不同群體間差異極大，從老年人的 79.6 % 到失業者的 16.7 % 不等（p.10、11）。在撒哈拉以南非洲、中東和北非以及大洋洲，極端貧窮問題仍然是嚴重的例外，其中撒哈拉以南非洲集中了全球 71 % 的極端貧窮人口（p.10）。在內陸發展中國家和大洋洲，將近三分之一的就業人口生活在極端貧窮中（p.11）。年輕人的工作貧窮風險是成年人的兩倍以上，在撒哈拉以南非洲將近一半的就業青年生活在工作貧窮中（p.11）。",
+  "metadata": {
+   "title": "SDG 1 消除貧窮｜落後地區或族群（全球）",
+   "goal": 1,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    10,
+    11
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G01-status",
+  "text": "在 2026 年，全球極端貧窮率為 10 %，大約有 8.26 億人生活在極端貧窮中（p.10）。在 2023 年，超過一半的全球人口（即 52.4 %）獲得了至少一項社會保障福利的涵蓋（p.10、11）。在 2025 年，全球有 2.84 億名勞工（佔就業人口的 7.9 %）生活在極端貧窮中（p.11）。",
+  "metadata": {
+   "title": "SDG 1 消除貧窮｜全球現況（全球）",
+   "goal": 1,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    10,
+    11
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G02-2030",
+  "text": "農業永續發展的 2024 年現狀評分為 3.3 分（滿分 5 分），顯示世界移動的速度不足以達成 2030 年的目標（p.12、13）。中東危機、日益頻繁且劇烈的天氣極端事件，以及官方發展援助和人道主義資金的減少，正威脅著朝著零飢餓目標的進展（p.12、13）。農業生產力和就業條件落後於其他面向，顯示生產力增長和農業工人的體面工作是根深蒂固的挑戰（p.13）。",
+  "metadata": {
+   "title": "SDG 2 消除飢餓｜離 2030 還差多少（全球）",
+   "goal": 2,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    12,
+    13
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G02-actions",
+  "text": "加速進展需要投資於具韌性、氣候智慧型的糧食系統（p.12）。應將社會保護和營養計畫（保護最脆弱群體免受衝擊）與針對小農的生產力、氣候適應和體面工作措施相結合（p.12）。",
+  "metadata": {
+   "title": "SDG 2 消除飢餓｜報告建議（全球）",
+   "goal": 2,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    12
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G02-gaps",
+  "text": "雖然全球有所改善，但西方亞洲的營養不良情況持續增加（p.12）。撒哈拉以南非洲的 5 歲以下兒童人口在 2012 年至 2024 年間激長了 20.3% 或 3140 萬名兒童，抵消了營養不良率的改善（p.12）。在 2018 年至 2024 年間，只有 30.8% 的 6 至 23 個月兒童食用了最低多樣化飲食，其中撒哈拉以南非洲僅佔 18.5%（p.13）。面臨中度至異常高糧食價格的最不發達國家比例僅微幅下降，且仍遠高於 2015 年至 2019 年的平均值（p.13）。",
+  "metadata": {
+   "title": "SDG 2 消除飢餓｜落後地區或族群（全球）",
+   "goal": 2,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    12,
+    13
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G02-status",
+  "text": "在 2025 年，估計有 6.45 億人（佔全球人口的 7.8%）長期處於營養不良狀態（p.12）。除了飢餓之外，2025 年有 21 億人（佔全球人口的 25.8%）經歷了中度或重度糧食不安全（p.12）。全球 5 歲以下兒童發育遲緩率從 26.4% 下降至 23.2%，消瘦率從 7.4% 下降至 6.6%（p.12）。全球公共農業支出在 2024 年達到 7250 億美元的歷史新高（p.12）。",
+  "metadata": {
+   "title": "SDG 2 消除飢餓｜全球現況（全球）",
+   "goal": 2,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    12
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G03-2030",
+  "text": "全球孕產婦死亡率仍然超過永續發展目標目標每10萬個活產70例的兩倍半（p.14）。結核病發病率自2015年以來僅下降了12%，遠遠落實世界衛生組織終結結核病策略在2025年達到50%和在2030年達到80%的里程碑（p.15）。2024年全球兒童慢性B型肝炎盛行率降至0.6%，但這仍遠高於2030年永續發展目標目標0.1%或更低（p.15）。瘧疾發病率上升，發病率為每1,000人64例，使世界偏離了在2030年消除瘧疾的軌道（p.16）。按照目前的速度，到2030年將有近四分之一的全球人口面臨與健康相關的財務困難（p.17）。",
+  "metadata": {
+   "title": "SDG 3 健康與福祉｜離 2030 還差多少（全球）",
+   "goal": 3,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G03-actions",
+  "text": "針對公平取得和高品質孕產婦衛生服務的有針對性投資，對於縮小差距和加速進展至關重要（p.14）。保持全球健康目標走在正軌上，需要更強大的初級衛生保健、擴大的預防和免疫接種，以及投向最落後國家的國際融資（p.14）。在接下來的五年中，首要任務必須是接觸完全沒有接種疫苗的兒童、預防疫情爆發並將永續免疫接種納入初級衛生保健（p.17）。縮小健康服務涵蓋與財務保護的差距需要加強對初級衛生保健的投資、擴大財務保護並對弱勢群體提供有針對性的支持，以及持續的政治承諾（p.17）。",
+  "metadata": {
+   "title": "SDG 3 健康與福祉｜報告建議（全球）",
+   "goal": 3,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    14,
+    17
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G03-gaps",
+  "text": "撒哈拉以南非洲和南亞雖然在2015年後減少了孕產婦死亡率，但兩者在2023年仍佔全球孕產婦死亡人數的87%（p.14）。低收入國家記錄的孕產婦死亡率為每10萬個活產346例，而高收入國家僅有10例（p.14）。5歲以下兒童死亡率在脆弱和受衝突影響的環境中幾乎是其他國家的3倍（p.15）。非洲繼續記錄最高的新生兒B型肝炎慢性感染盛行率，達到1.4%（p.15）。已開發地區的全球衛生緊急應變能力評分平均為77，相比之下開發中地區為59，最不發達國家僅有49（p.16）。",
+  "metadata": {
+   "title": "SDG 3 健康與福祉｜落後地區或族群（全球）",
+   "goal": 3,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    14,
+    15,
+    16
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G03-status",
+  "text": "全球孕產婦死亡率從2000年的每10萬個活產328例下降至2023年的197例（p.14）。2024年全球5歲以下兒童死亡率降至每1,000個活產37.4例（p.15）。自2015年以來，愛滋病毒感染減少了30%，愛滋病相關死亡人數減少了35%（p.15）。藥物治療和綜合干預使需要熱帶被忽略疾病治療的人數從2010年的21.9億下降到2024年的14.1億（p.16）。15歲及以上成人的每年人均酒精消費量在2010年至2024年間下降了13%（p.16）。",
+  "metadata": {
+   "title": "SDG 3 健康與福祉｜全球現況（全球）",
+   "goal": 3,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    14,
+    15,
+    16
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G04-2030",
+  "text": "報告本章沒有明確說明離 2030 年目標還差多少的具體量化差距，但強調仍有 2.73 億名兒童與青少年無法獲得教育，且學習危機持續加深（p.18）。",
+  "metadata": {
+   "title": "SDG 4 優質教育｜離 2030 還差多少（全球）",
+   "goal": 4,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    18
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G04-actions",
+  "text": "確保每個兒童都能獲得優質教育，需要對公平、韌性與包容性教育系統進行更強有力的投資，以解決基礎學習、長期資金不足和系統性不平等的結構性危機（p.18）。這意味著要加強教師培訓、優先配置教育預算、改善基礎設施，並為每位學習者提供數位技能，從遠落後的國家和弱勢族群開始（p.18）。縮小這些差距需要針對經濟障礙、地理排除以及入學和學習成果中性別特定劣勢的目標政策（p.19）。隨著人工智慧轉型教育與勞動市場，加強基礎數位技能與批判性思維將成為減少不平等和支持數位經濟包容性參與的關鍵（p.19）。",
+  "metadata": {
+   "title": "SDG 4 優質教育｜報告建議（全球）",
+   "goal": 4,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    18,
+    19
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G04-gaps",
+  "text": "在撒哈拉以南非洲，僅有 68% 的兒童完成小學教育，47% 完成初中，且僅有 28% 完成高中（p.18）。近 4 成的國家在小學完成率上仍未達到性別平等，而在高中階段這一比例上升至近 6 分之 5 的國家（p.19）。最貧窮與最富裕前 20% 人口的同儕比率在小學教育為 0.91，初中降至 0.68，高中更降至 0.34（p.19）。農村地區的城鄉差距明顯，鄉村兒童完成高中教育的比率僅為同儕的 76%（p.19）。",
+  "metadata": {
+   "title": "SDG 4 優質教育｜落後地區或族群（全球）",
+   "goal": 4,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    18,
+    19
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G04-status",
+  "text": "全球各教育階段的完成率自 2015 年起有所上升，小學從 85% 升至 88%，初中從 75% 升至 78%，高中從 53% 升至 61%（p.18）。全球未入學率僅微幅下降，從 2015 年的 17.4% 降至 2024 年的 16.8%，仍有 2.73 億名兒童與青少年無法獲得教育（p.18）。全球超過五分之一的小學仍缺乏電力、安全飲用水或基礎衛生設施（p.19）。在 2024 年，全球約五分之一的教師仍未達到其國家的最低資格標準（p.19）。",
+  "metadata": {
+   "title": "SDG 4 優質教育｜全球現況（全球）",
+   "goal": 4,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    18,
+    19
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G05-2030",
+  "text": "依據目前的進展速度，男女在管理職位上要達到平等代表性需要花費超過 50 年的時間（p.20）。在 2025 年，僅有四分之一的國家擁有完善的系統來追蹤並為性別平等進行公共資源配置（p.20）。在擁有數據的 131 個國家中，僅有 44% 禁止直接與間接歧視，且只有 38% 擁有明確將婚內強姦罪刑化的同意型強姦法（p.21）。接近半數的國家仍然限制女性從事與男性相同的工作，且僅有 23% 無例外地將最低結婚年齡設定為 18 歲（p.21）。",
+  "metadata": {
+   "title": "SDG 5 性別平等｜離 2030 還差多少（全球）",
+   "goal": 5,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    20,
+    21
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G05-actions",
+  "text": "達成性別平等需要對性、生殖健康進行持續投資，並採取果斷行動以移除歧視性法律及終結有害實踐（p.20）。必須強化女性的經濟權利與性別回應式融資，並轉變持續限制女性與女孩機會的社會規範與機構（p.20）。擴大取得性與生殖醫療保健服務、解決結構性不平等，以及改變限制女性自主權的性別規範，是關閉落差的必要條件（p.21）。推進女性的經濟賦權需要更強而有力的法律保護，以及更一致地落實現有的法律（p.21）。",
+  "metadata": {
+   "title": "SDG 5 性別平等｜報告建議（全球）",
+   "goal": 5,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    20,
+    21
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G05-gaps",
+  "text": "在小島嶼發展中國家，伴侶身體及/或性暴力的盛行率高於全球平均水準（p.21）。撒哈拉以南非洲和南亞記錄到最高的童婚率，分別有 31% 和 25% 的年輕女性在童年時期結婚（p.21）。在身體自主權方面，歐洲與北美洲擁有最高比例（87.2%）的全方位自主權女性，而撒哈拉以南非洲的比例最低，僅有 36.8%（p.21）。在有數據可查的 78 個國家中，有 68 個國家的農業家庭中不到一半的女性回報擁有或持有安全的農業土地權利（p.21）。",
+  "metadata": {
+   "title": "SDG 5 性別平等｜落後地區或族群（全球）",
+   "goal": 5,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    21
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G05-status",
+  "text": "全球女性在國會議席、地方政府職位及管理職位分別佔 27.4%、35.6% 及 30.5%，但相較於 2015 年僅有微幅進展（p.20）。自 2019 年以來，已有 99 項法律改革推進女性權利，且在 2025 年有 123 個國家採納性別預算編列的要素（p.20）。全球有 8.4 億人（近三分之一的女性）在其一生中曾遭受伴侶的身體及/或性暴力（p.20、21）。大約有 2.3 億名女孩和婦女曾遭受女性生殖器割禮，且每年約有 400 萬名女孩遭受此實踐（p.20、21）。",
+  "metadata": {
+   "title": "SDG 5 性別平等｜全球現況（全球）",
+   "goal": 5,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    20,
+    21
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G06-2030",
+  "text": "報告本章沒有明確說明離 2030 年目標還差多少的具體總體差距數字，但指出資金不足、氣候壓力加劇與執行落後是主要障礙（p.23）。",
+  "metadata": {
+   "title": "SDG 6 淨水與衛生｜離 2030 還差多少（全球）",
+   "goal": 6,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    23
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G06-actions",
+  "text": "落實安全且永續的水資源與衛生需要更強健的機構、專門投資、改善監測以及更多的社區參與（p.22）。加強國家監測網路並採用地球觀測、公民科學和低成本感測器等創新技術，對於長期控制污染至關重要（p.23）。會員國必須將水資源管理直接且結構性地整合至國家氣候調適規劃中，以建立長期的環境與總體經濟韌性（p.23）。",
+  "metadata": {
+   "title": "SDG 6 淨水與衛生｜報告建議（全球）",
+   "goal": 6,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    22,
+    23
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G06-gaps",
+  "text": "在 2024 年，最不發達國家缺乏這些基本服務的可能性約為全球平均的 2 至 3 倍（p.22）。低收入國家的露天排便率高達全球平均的 4 倍（p.22）。受衝突與不穩定局勢影響的國家，在所有 3 項指標上落後穩定國家 33 至 38 個百分點（p.22）。大約 10% 的全球人口生活在水資源壓力達到高或臨界水準的國家中（p.22）。在調查的 183 個國家中，有 73 個國家在落實水資源管理框架方面遠遠落後（p.23）。",
+  "metadata": {
+   "title": "SDG 6 淨水與衛生｜落後地區或族群（全球）",
+   "goal": 6,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    22,
+    23
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G06-status",
+  "text": "由 2015 年至 2024 年，全球有 9.61 億人獲得安全管理的飲用水，12 億人獲得安全管理的衛生設施，16億人獲得基本衛生服務（p.22）。到 2024 年，全球飲用水涵蓋率達到 74%，衛生設施涵蓋率為 58%，基本衛生服務涵蓋率為 80%（p.22）。全球水資源使用效率在 2015 年至 2023 年間提高了 24%，從每立方米 17.4 美元增至 21.5 美元（p.22）。在 2023 年，全球水資源管理的綜合評分平均達到 57 分（滿分 100 分），高於 2017 年的 49 分（p.23）。",
+  "metadata": {
+   "title": "SDG 6 淨水與衛生｜全球現況（全球）",
+   "goal": 6,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    22,
+    23
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G07-2030",
+  "text": "預計到2030年，電力普及率僅會微幅增長至92.5%（p.24）。預測顯示，到2030年將只有79%的全球人口能夠使用乾淨烹飪，仍有約18億人依賴汙染性燃料和技術（p.24）。在2010年至2023年間，沒有任何地區達到能源效率的SDG目標所設定的每年2.6%改善率（p.25）。",
+  "metadata": {
+   "title": "SDG 7 可負擔的潔淨能源｜離 2030 還差多少（全球）",
+   "goal": 7,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    24,
+    25
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G07-actions",
+  "text": "在這些具有挑戰性的地區彌合普及差距，需要加速推廣分散式再生能源技術，例如離網太陽能解決方案和微電網（p.24）。實現全面普及需要加強政治需求與承諾、提升技術能力，並確保沒有任何地區落後（p.24）。跨所有部門的加速行動，特別是在熱能和運輸領域，並由強健的政策和投資支持，對於縮小差距至關重要（p.25）。支持乾淨與再生能源的國際財務流動在2024年達到246億美元（p.25）。",
+  "metadata": {
+   "title": "SDG 7 可負擔的潔淨能源｜報告建議（全球）",
+   "goal": 7,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    24,
+    25
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G07-gaps",
+  "text": "撒哈拉以南非洲地區仍然落後，佔全球無電可用人口的86%（p.24）。2024年，撒哈拉以南非洲僅有22%的人口能夠使用乾淨烹飪燃料和技術（p.24）。2024年，高所得與中高所得國家的人均再生能源容量分別達到1224瓦與808瓦，而低中所得國家僅有117瓦，低所得國家更只有34瓦（p.25）。大洋洲、撒哈拉以南非洲、小島嶼發展中國家、最不發達國家和內陸發展中國家都記錄了低於平均的增長率，面臨被拋在後面的風險（p.25）。",
+  "metadata": {
+   "title": "SDG 7 可負擔的潔淨能源｜落後地區或族群（全球）",
+   "goal": 7,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    24,
+    25
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G07-status",
+  "text": "從2015年到2024年，全球電力普及率從87%增長到92%（p.24）。乾淨烹飪燃料和技術的普及率上升了11個百分點，達到75%（p.24）。再生能源占全球能源使用的比例在2023年達到18%，其中電力供應領先，超過30%（p.24、25）。2024年，已安裝的再生能源發電容量達到全球歷史新高，人均達到544瓦（p.25）。",
+  "metadata": {
+   "title": "SDG 7 可負擔的潔淨能源｜全球現況（全球）",
+   "goal": 7,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    24,
+    25
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G08-2030",
+  "text": "最不發達國家的經濟成長率預計在 2027 年達到 4.4%，這依然遠低於 2030 年議程所設定的 7% 目標（p.26）。處於未就業、未受教育或未受訓練狀態的年輕人比例預計在 2027 年達到 20.2%（p.27）。",
+  "metadata": {
+   "title": "SDG 8 就業與經濟成長｜離 2030 還差多少（全球）",
+   "goal": 8,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    26,
+    27
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G08-actions",
+  "text": "為女性、青年和脆弱經濟體創造公平且安全就業機會的關鍵，在於縮小數位與金融包容性差距、對生產力和科技進行持續投資（p.26）。扭轉青年未就業、未受教育或未受訓練等趨勢，需要擴大教育、工作訓練與合宜工作的取得管道（p.27）。為了達成 2030 年消除童工目標，當務之急是加強社會保護、提供合宜工作機會並加速採取行動（p.27）。",
+  "metadata": {
+   "title": "SDG 8 就業與經濟成長｜報告建議（全球）",
+   "goal": 8,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    26,
+    27
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G08-gaps",
+  "text": "在最不發達國家和撒哈拉以南非洲地區，非正式就業的比例上升至接近 9 成勞工（p.27）。全球有五分之一的年輕人處於未就業、未受教育或未受訓練狀態（p.26）。在北非和西亞，女性失業的可能性是男性的兩倍（p.27）。全球有近 1.38 億名兒童受到童工影響，其中撒哈拉以南非洲繼續承擔最重的負擔，佔了所有童工的近三分之二（p.26、27）。",
+  "metadata": {
+   "title": "SDG 8 就業與經濟成長｜落後地區或族群（全球）",
+   "goal": 8,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    26,
+    27
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G08-status",
+  "text": "全球失業率在 2025 年維持在 4.9%（p.26、27）。2025 年全球有 79% 的成年人在銀行、行動貨幣提供者或其他金融機構擁有帳戶，高於 2021 年的 74%（p.26）。非正式就業佔 2025 年全球就業人數的 57.9%（p.27）。旅遊業在 2024 年僱用了全球約二十分之一的就業人口，在全球 134 個國家中僱用了 1.73 億人（p.27）。",
+  "metadata": {
+   "title": "SDG 8 就業與經濟成長｜全球現況（全球）",
+   "goal": 8,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    26,
+    27
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G09-2030",
+  "text": "報告本章沒有明確說明離 2030 年目標還差多少具體數字（p.28）。",
+  "metadata": {
+   "title": "SDG 9 產業創新與基礎建設｜離 2030 還差多少（全球）",
+   "goal": 9,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    28
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G09-actions",
+  "text": "擴大對具韌性的基礎設施、永續工業化與創新的投資，對於推動具包容性且永續的工業成長至關重要（p.28）。加強國際對開發中國家在研發、資金和技術方面的支援，是實現目標的關鍵（p.28）。",
+  "metadata": {
+   "title": "SDG 9 產業創新與基礎建設｜報告建議（全球）",
+   "goal": 9,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    28
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G09-gaps",
+  "text": "許多開發中地區的研發投資仍佔不到 GDP 的 1%，且在研究能力上遠遠落後（p.28、29）。低收入國家中僅有 4% 的人口能夠使用 5G（p.28、29）。拉丁美洲和加勒比海地區的每人製造業附加價值下降了 16.7%（p.28）。在最不發達國家和內陸發展中國家，分別有 12% 和 11% 的人仍然缺乏任何行動寬頻信號的接入（p.29）。女性在研究人員中依然代表性不足，全球佔比僅有 31.4%（p.29）。",
+  "metadata": {
+   "title": "SDG 9 產業創新與基礎建設｜落後地區或族群（全球）",
+   "goal": 9,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    28,
+    29
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G09-status",
+  "text": "全球製造業在 2025 年成長了 2.7%，且海運貿易在 2024 年達到破紀錄的 241億公噸（p.28）。全球研發支出佔 GDP 的比例從 2015 年的 1.71% 上升至 2023 年的 1.92%（p.28、29）。到 2025 年，5G 網路覆蓋了全球 55% 的人口，行動寬頻則達到 96%（p.28、29）。2025 年全球能源燃燒與工業製程的二氧化碳排放量達到破紀錄的 381億噸（p.29）。",
+  "metadata": {
+   "title": "SDG 9 產業創新與基礎建設｜全球現況（全球）",
+   "goal": 9,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    28,
+    29
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G10-2030",
+  "text": "勞動佔 GDP 的比例從 2015 年的 53.0% 下降至 2025 年的 52.6%，相當於每位勞工每年損失 196 美元的購買力平價（p.31）。大約有將近五分之一的人口回報在過去 12 個月內曾遭受歧視（p.30、31）。在 2025 年，至少有 7900 人在移民途中死亡或失蹤，雖然比 2024 年的紀錄 9197 人下降，但這不應被解讀為單純的進展（p.31）。官方發展援助佔總發展資源流動的比例從 2015 年的 54% 下滑至 2024 年的 50%（p.31）。",
+  "metadata": {
+   "title": "SDG 10 減少不平等｜離 2030 還差多少（全球）",
+   "goal": 10,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    30,
+    31
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G10-actions",
+  "text": "減少不平等需要縮小所得差距、保護勞動權益以及擴大發展融資（p.30）。解決這些差距需要採取再分配政策、提高勞動在經濟成長中的比例、將官方發展援助與外國投資導向最需要的國家，並解決強制流離失所的根本原因（p.30）。填補歧視數據的關鍵缺口對於了解歧視的真實規模以及推進不遺漏任何人的承諾至關重要（p.31）。減少全球流離失所的情況需要解決衝突的根本原因，並確保對難民與收容國提供充足的支持（p.31）。",
+  "metadata": {
+   "title": "SDG 10 減少不平等｜報告建議（全球）",
+   "goal": 10,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    30,
+    31
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G10-gaps",
+  "text": "東亞與東南亞在包容性成長表現最佳，有 73% 的國家達成，而中亞與南亞則落後，僅有 38%（p.30）。小島嶼發展中國家與內陸發展中國家面臨勞動佔 GDP 比例最急劇的下降，分別減少了 1.9 個百分點與 1.5 個百分點（p.31）。身心障礙者承受最高程度的歧視，通報率比整體人口高出兩到三倍（p.31）。亞洲是 2025 年最致命的移民地區，記錄了超過 3300 起死亡人數，連續三年打破紀錄（p.31）。",
+  "metadata": {
+   "title": "SDG 10 減少不平等｜落後地區或族群（全球）",
+   "goal": 10,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    30,
+    31
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G10-status",
+  "text": "在 2025 年，全球有 57.9% 的工作年齡人口就業，為 36 億名勞工及其家庭提供直接的勞動收入支持（p.31）。自 2015 年以來，6 成的國家降低了生活在低於中位數收入一半以下的人口比例（p.30）。截至 2025 年年中，全球生活在難民狀態的人口比例達到每 10 萬人中有 444 人，超過 2015 年水準的兩倍（p.30、31）。在 2024 年，開發中國家收到的總發展資源流動達到 5080 億美元的固定價格，比 2015 年高出 61%（p.31）。",
+  "metadata": {
+   "title": "SDG 10 減少不平等｜全球現況（全球）",
+   "goal": 10,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    30,
+    31
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G11-2030",
+  "text": "如果沒有加速的投資，全球的貧民窟人口在2030年之前可能會超過12億人（p.32）。",
+  "metadata": {
+   "title": "SDG 11 永續城市與社區｜離 2030 還差多少（全球）",
+   "goal": 11,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    32
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G11-actions",
+  "text": "支援永續城市發展需要整合且以數據為基礎的都市規劃，藉此擴大經濟實惠的住宅、永續運輸與公共空間（p.32）。扭轉現狀需要更強而有力的房屋政策、更好的數據蒐集與報告，並顯著增加對包容性城市發展的投資（p.32）。改善大眾運輸需要更多對高容量且低排放選項的投資，並加強對非正規系統的監管（p.33）。在2025年3月第二屆世界衛生組織空氣污染與健康大會之後，超過100個國家承諾採取更強而有力的空氣品質標準（p.33）。",
+  "metadata": {
+   "title": "SDG 11 永續城市與社區｜報告建議（全球）",
+   "goal": 11,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    32,
+    33
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G11-gaps",
+  "text": "撒哈拉以南非洲以及快速成長的地區在公共運輸的安全性與可靠性上仍然存在著關鍵的落差（p.32、33）。公車佔了公共運輸選項的78%，而軌道和地鐵等大容量系統僅佔了22%（p.33）。撒哈拉以南非洲、北非與西亞在空氣品質改善方面幾乎沒有進展（p.33）。",
+  "metadata": {
+   "title": "SDG 11 永續城市與社區｜落後地區或族群（全球）",
+   "goal": 11,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    32,
+    33
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G11-status",
+  "text": "在2024年，全球有高達11.6億的城市居民住在貧民窟或非正規聚落中，大約佔了全球城市居民的24.8%（p.32）。在2020年至2025年間，能夠便利使用大眾運輸的城市居民比例從53.2%上升到61.5%（p.32、33）。2020年至2025年間，城市土地擴張速率與人口成長速率分別為0.83%和0.81%，顯示出土地使用效率的提升（p.32、33）。全球細懸浮微粒濃度在2010年為每立方公尺34.4微克，到2020年降至每立方公尺25.4微克，但在2023年停滯在每立方公尺26.1微克（p.33）。",
+  "metadata": {
+   "title": "SDG 11 永續城市與社區｜全球現況（全球）",
+   "goal": 11,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    32,
+    33
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G12-2030",
+  "text": "如果不向資源效率和更永續的消費模式做出重大轉變，關於永續資源管理的永續發展目標目標在 2030 年將仍然遙不可及（p.34）。",
+  "metadata": {
+   "title": "SDG 12 責任消費與生產｜離 2030 還差多少（全球）",
+   "goal": 12,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    34
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G12-actions",
+  "text": "改善消費與生產模式將需要更強健的數據與監控系統，並將永續方法主流化至國家政策與投資決策中（p.34）。針對小島嶼發展中國家和最不發達國家的目標國際支援，對於加速全球進展至關重要（p.34）。各國與企業已將永續發展框架付諸實施，現在必須依此採取行動（p.35）。",
+  "metadata": {
+   "title": "SDG 12 責任消費與生產｜報告建議（全球）",
+   "goal": 12,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    34,
+    35
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G12-gaps",
+  "text": "全球資源消耗極度不平等，高收入國家生活的一半世界人口消耗了所有全球材料的 80%（p.34）。永續旅遊監控工具的涵蓋率在撒哈拉以南非洲下降至 35%，而小島嶼發展中國家和最不發達國家則分別落後至 27% 和 23%（p.34）。在永續公共採購中，只有 39 個合規國家回報監控合約價值或數量，僅有 11 個國家回報監控永續成效（p.35）。開發中國家和中小企業經常缺乏資源、技術專業知識和系統來符合報告要求，因此面臨被排除在全球供應鏈之外的風險（p.35）。",
+  "metadata": {
+   "title": "SDG 12 責任消費與生產｜落後地區或族群（全球）",
+   "goal": 12,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    34,
+    35
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G12-status",
+  "text": "每年消費者食物浪費已超過 10.5億噸，且電子廢棄物每年激增至 6500 萬噸，其中正式回收的比例不到四分之一（p.34）。2024年的化石燃料補貼總額達 9210億美元，雖然較 2022 年的高峰下降，但仍遠高於疫情前的水平（p.34）。在永續旅遊監控工具方面，2015年至2024年間有 56% 的國家編製了至少一種國際商定的工具（p.34）。",
+  "metadata": {
+   "title": "SDG 12 責任消費與生產｜全球現況（全球）",
+   "goal": 12,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    34
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G13-2030",
+  "text": "目前的承諾仍然完全不足以將升溫限制在 1.5°C 的目標，即使各國完全落實現有的氣候承諾，本世紀升溫預計仍將達到 2.3 至 2.5°C（p.36）。世界氣象組織預測，2026 年至 2030 年的每一年都將比工業化前水準高出 1.3°C 至 1.9°C（p.36）。在現行政策下，升溫數字將上升至 2.8°C，並帶來災難性影響（p.36）。",
+  "metadata": {
+   "title": "SDG 13 氣候行動｜離 2030 還差多少（全球）",
+   "goal": 13,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    36
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G13-actions",
+  "text": "強化減緩、擴大調適、持續投資以及堅定不移的政治意願，對於保護來之不易的發展成果至關重要（p.36）。減少破壞需要從一開始就建造能承受災害的基礎設施，這意味著將災害與氣候風險納入基礎設施的全生命週期中（p.37）。成功達成目標將取決於動員私人投資、擴大資本取得管道、改善分散的氣候融資格局，以及更好地將投資框架與氣候目標對齊（p.37）。",
+  "metadata": {
+   "title": "SDG 13 氣候行動｜報告建議（全球）",
+   "goal": 13,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    36,
+    37
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G13-gaps",
+  "text": "全球最脆弱的國家持續承受不成比例的負擔，最不發達國家佔全球通報損失的近 13%，但其 GDP 總額僅佔 1.36%（p.36）。最不發達國家佔全球災害死亡人數的 29%，儘管其僅佔通報國家人口的 12%（p.37）。內陸發展中國家承受了 21% 的死亡人數，但其人口僅佔 5.1%，小島嶼發展中國家則佔 1.4% 的死亡率，人口佔 0.5%（p.37）。",
+  "metadata": {
+   "title": "SDG 13 氣候行動｜落後地區或族群（全球）",
+   "goal": 13,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    36,
+    37
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G13-status",
+  "text": "全球溫室氣體排放量在 2024 年創下 577億噸二氧化碳當量的紀錄，比 2023 年高出 2.3%（p.36）。氣候融資已連續 3 年超過 1000億美元的目標，在 2023 年達到 1328億美元，2024 年達到 1367億美元（p.37）。過去十年期間，全球災害相關死亡率與前一個十年相比下降了近 65%（p.36、37）。",
+  "metadata": {
+   "title": "SDG 13 氣候行動｜全球現況（全球）",
+   "goal": 13,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    36,
+    37
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G14-2030",
+  "text": "昆明-蒙特婁全球生物多樣性框架承諾各國在 2030 年前保護 30% 的海洋，這意味著覆蓋率必須在 4 年內成長 3 倍（p.38）。漁業補貼協定的第二階段談判必須在 4 年內完成，以針對導致產能過剩和過漁的剩餘補貼（p.38）。",
+  "metadata": {
+   "title": "SDG 14 保育海洋生態｜離 2030 還差多少（全球）",
+   "goal": 14,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    38
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G14-actions",
+  "text": "擴大以區域為基礎的保護措施、加強漁業管理，以及增加對海洋研究與觀測系統的投資，對於保護生物多樣性和維持海洋資源至關重要（p.38）。世界貿易組織漁業補貼協定禁止與非法、未報告和不受規範捕撈相關的補貼，並限制對過漁魚群開發的支持（p.38）。擴大長期海洋觀測對於支持生態系統及依賴其生存的社群進行有效的調適與減緩措施是不可或缺的（p.39）。",
+  "metadata": {
+   "title": "SDG 14 保育海洋生態｜報告建議（全球）",
+   "goal": 14,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    38,
+    39
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G14-gaps",
+  "text": "國家管轄範圍以外的區域保護嚴重不足，覆蓋率僅有 1.66%（p.38）。大多數國家目前僅回報 1 到 5 年的觀測數據，且在沿海亞洲、非洲以及北大西洋以外的大片公海存在顯著的觀測缺口（p.39）。漁業資源永續性在地中海仍然偏低，並在部分中太平洋和南大西洋持續下降（p.39）。永續漁業佔國內生產毛額的比例在小島嶼發展中國家、最不發達國家以及東南亞等地呈現下降趨勢（p.39）。",
+  "metadata": {
+   "title": "SDG 14 保育海洋生態｜落後地區或族群（全球）",
+   "goal": 14,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    38,
+    39
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G14-status",
+  "text": "海洋保護區範圍正式達到 10.01%，全球海洋保護取得重要里程碑（p.38）。世界貿易組織漁業補貼協定於 2025 年 9 月 15 日生效，已有 120 個成員國接受該協定（p.38）。海洋吸收了大約全球 29% 的人為二氧化碳排放量，是地球上最關鍵的氣候緩衝區之一（p.39）。過去 40 年間，全球表層海水平均 pH 值從 8.11 下降至 8.04，顯示海水酸化加劇（p.39）。",
+  "metadata": {
+   "title": "SDG 14 保育海洋生態｜全球現況（全球）",
+   "goal": 14,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    38,
+    39
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G15-2030",
+  "text": "為了在2030年實現停止生物多樣性喪失的目標，各國正將重心從廣泛的環境承諾轉向具體行動（p.40）。擴大保護並更新關鍵生物多樣性區域網路將是到2030年必不可少的工作（p.41）。報告本章沒有明確說明離2030年目標還差多少具體量化數據，但強調需加快步伐將框架轉化為行動（p.40）。",
+  "metadata": {
+   "title": "SDG 15 保育陸域生態｜離 2030 還差多少（全球）",
+   "goal": 15,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    40,
+    41
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G15-actions",
+  "text": "縮小生物多樣性保護、森林保育和物種保護方面的差距，需要更強而有力的治理、持續的投資和加速實施（p.40）。遏制森林喪失需要對受影響最嚴重的地區採取有針對性的行動，特別是在農業擴張仍然是主要驅動因素的地方（p.41）。各國正透過國家立法、行動計畫和整合會計系統，深化將生物多樣性納入國家規劃的進程（p.40）。",
+  "metadata": {
+   "title": "SDG 15 保育陸域生態｜報告建議（全球）",
+   "goal": 15,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    40,
+    41
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G15-gaps",
+  "text": "拉丁美洲和加勒比海地區、撒哈拉以南非洲以及東南亞自1990年以來各自喪失了超過14%的森林，且自2000年以來速度未見減緩（p.41）。撒哈拉以南非洲擁有自1990年以來森林面積百分比降幅最大的10個國家中的8個，有些國家甚至失去了超過50%的森林面積（p.41）。在入侵外來種的管理上，僅約26%的國家制定了專門的法律，且在57個接受調查的國家中，只有67%回報有專門的國家預算分配（p.40）。",
+  "metadata": {
+   "title": "SDG 15 保育陸域生態｜落後地區或族群（全球）",
+   "goal": 15,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    40,
+    41
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G15-status",
+  "text": "全球生物多樣性治理正在擴大，截至2025年已有155個國家建立國家生物多樣性目標，但仍有超過48600個物種面臨滅絕威脅（p.40）。全球森林面積從1990年佔地球土地的33.3%下降至今日的31.8%，過去35年間縮減了2.031億公頃（p.41）。大約三分之二的關鍵生物多樣性區域至少部分位於受保護和保育的區域內，每個區域的平均受保護覆蓋率在2025年達到45%（p.41）。溫水造礁珊瑚是惡化最快的物種群，面臨高滅絕風險的比例從2008年的三分之一上升到2025年的44%（p.41）。",
+  "metadata": {
+   "title": "SDG 15 保育陸域生態｜全球現況（全球）",
+   "goal": 15,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    40,
+    41
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G16-2030",
+  "text": "按照當前趨勢，2030年的全球謀殺率將比2015年降低大約四分之一，這遠遠低於顯著減少所有形式暴力與相關死亡率、即至少減少50%的可持續發展目標（p.42）。2025年時，30歲或以下的國會議員比例維持在2.8%，40歲或以下的議員比例維持在19%，這兩項數據皆遠低於國際議會聯盟設定的15%和35%目標（p.43）。以目前每年大約新增兩個符合標準機構的速度來看，若無加速努力，2030年要實現全球普遍合規將是遙不可及（p.43）。",
+  "metadata": {
+   "title": "SDG 16 和平正義與健全制度｜離 2030 還差多少（全球）",
+   "goal": 16,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    42,
+    43
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G16-actions",
+  "text": "建立和平、公正和包容的社會需要更強大的法治、對人權捍衛者更好的保護、對腐敗採取嚴肅行動，以及更具代表性的機構（p.42）。結束武裝衝突、加強機構建設並維護國際人道法和人權法，對於更好地保護平民和減少人道主義需求仍然至關重要（p.42）。需要採取更強有力的措施，包括領導層配額、降低參選年齡，以及對決策角色中的婦女和年輕人給予更多支持（p.43）。沒有更強的執行機制和獨立監督，法律與現實之間的差距將會持續存在（p.43）。",
+  "metadata": {
+   "title": "SDG 16 和平正義與健全制度｜報告建議（全球）",
+   "goal": 16,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    42,
+    43
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G16-gaps",
+  "text": "拉丁美洲和加勒比海地區的謀殺率最高，在2024年達到每10萬人19.3人。女性謀殺率的下降速度僅為男性的一半。並且在衝突中，五分之一的死者是兒童，四分之一是女性（p.42）。拉丁美洲和加勒比海地區也是人權捍衛者死傷最嚴重的地區，佔2015年以來全球所有殺害事件的大約60%（p.42）。在低收入國家中，女性在公共服務和司法機構的代表性比例分別降至0.36和0.42。小島嶼發展中國家也顯著代表性不足，僅有11%的國家完全符合人權機構標準（p.43）。",
+  "metadata": {
+   "title": "SDG 16 和平正義與健全制度｜落後地區或族群（全球）",
+   "goal": 16,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    42,
+    43
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G16-status",
+  "text": "全球謀殺率從2015年的每10萬人5.1人下降至2024年的5.1人，衝突相關平民死亡人數也在2025年下降了23%（p.42）。在低收入國家，向公職人員行賄或被索賄的比例高達27%，高於高收入國家的9%（p.43）。截至2026年已有141個國家採納了資訊取得法，且有89個國家擁有完全符合巴黎原則的獨立國家人權機構（p.43）。",
+  "metadata": {
+   "title": "SDG 16 和平正義與健全制度｜全球現況（全球）",
+   "goal": 16,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    42,
+    43
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G17-2030",
+  "text": "外債達到破紀錄的 8.9 兆美元，且連續第三年各國支付的債務償還金額超過其收到的新融資（p.45）。距離 2020 年將最不發達國家在全球出口中的佔額加倍的永續發展目標過去了 5 年，至今仍未達成，服務業的趨勢甚至指向反方向（p.44）。官方發展援助的急劇削減威脅到長期依賴外部融資國家的統計系統資金，使十年的進展面臨風險（p.45）。",
+  "metadata": {
+   "title": "SDG 17 夥伴關係｜離 2030 還差多少（全球）",
+   "goal": 17,
+   "type": "離 2030 還差多少",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    44,
+    45
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G17-actions",
+  "text": "要振興實現 2030 年目標所需的全球夥伴關係，必須扭轉援助下降的趨勢、應對債務脆弱性（p.44）。需要將投資動員到最需要的小組國家、縮小數位落差，並維持對支持健全政策的數據與統計系統的融資（p.44）。維持統計系統的進展將需要多年度的資金承諾、更強健的國家治理，以及對收集與傳播數據之熟練員工和系統的投資（p.45）。",
+  "metadata": {
+   "title": "SDG 17 夥伴關係｜報告建議（全球）",
+   "goal": 17,
+   "type": "報告建議",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    44,
+    45
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G17-gaps",
+  "text": "最不發達國家僅佔全球出口不到 2%，且有三分之二的人口沒有網路可用（p.44）。在 2025 年，最不發達國家僅有 34% 的人口、內陸發展中國家僅有 38% 的人口在網路上（p.45）。網路使用存在顯著的性別落差，有 77% 的男性上網，相較之下女性為 71%，這使得連接網路的男性比女性多出 2.8 億人（p.45）。固定寬頻的使用高度集中於中高收入與高收入國家，卻因高昂成本與有限的基礎設施而在低收入國家幾乎不存在（p.45）。",
+  "metadata": {
+   "title": "SDG 17 夥伴關係｜落後地區或族群（全球）",
+   "goal": 17,
+   "type": "落後地區或族群",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    44,
+    45
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "G17-status",
+  "text": "在 2025 年，官方發展援助總額跌至 1743 億美元，僅佔捐助國總國民總收入的 0.26%（p.44）。開發中經濟體在 2024 年佔全球商品出口近半，且全球近四分之三的人口已連上網路（p.44）。全球外國直接投資在 2025 年升至估計 1.6 兆美元，而低收入與中低收入國家的匯款在 2024 年強勁反彈至 6870 億美元（p.44）。在 2025 年，全球近四分之三的人口能使用網路，固定寬頻普及率達到每 100 人有 20 個訂閱數（p.45）。",
+  "metadata": {
+   "title": "SDG 17 夥伴關係｜全球現況（全球）",
+   "goal": 17,
+   "type": "全球現況",
+   "country": "全球",
+   "source": "The Sustainable Development Goals Report 2026",
+   "page": [
+    44,
+    45
+   ],
+   "source_url": "https://unstats.un.org/sdgs/report/2026/The-Sustainable-Development-Goals-Report-2026.pdf",
+   "date": "2026-08-04",
+   "document_type": "AI 整理摘要（數字已對照原文）"
+  }
+ },
+ {
+  "doc_id": "AUS-01",
+  "text": "澳洲（AUS）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2020 年的 0.9%。近 5 年內有資料的最早年份是 2016 年，以 2016 年對照 2020 年，從 0.5%上升到 0.9%，變化 +0.4 個百分點；依此指標越低越好，屬於退步。注意：最新資料只到 2020 年，較為落後。",
+  "metadata": {
+   "title": "澳洲 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-02",
+  "text": "澳洲（AUS）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "澳洲 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-03",
+  "text": "澳洲（AUS）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 83.05 歲。近 5 年（2019–2024 年），從 82.9 歲上升到 83.05 歲，變化 +0.15 歲；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "澳洲 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-04",
+  "text": "澳洲（AUS）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。世界銀行資料在 2000–2024 年沒有澳洲這項指標的數值，無法說明現況。",
+  "metadata": {
+   "title": "澳洲 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-05",
+  "text": "澳洲（AUS）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 38%。近 5 年（2019–2024 年），從 30.46%上升到 38%，變化 +7.54 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-06",
+  "text": "澳洲（AUS）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。世界銀行資料在 2000–2024 年沒有澳洲這項指標的數值，無法說明現況。",
+  "metadata": {
+   "title": "澳洲 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-07",
+  "text": "澳洲（AUS）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 12.3%。近 5 年（2016–2021 年），從 9.6%上升到 12.3%，變化 +2.7 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-08",
+  "text": "澳洲（AUS）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 3.94%。近 5 年（2019–2024 年），從 5.14%下降到 3.94%，變化 -1.2 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-09",
+  "text": "澳洲（AUS）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2021 年的 1.85%。近 5 年內有資料的最早年份是 2017 年，以 2017 年對照 2021 年，從 1.87%下降到 1.85%，變化 -0.02 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "澳洲 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-10",
+  "text": "澳洲（AUS）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2020 年的 33.8。近 5 年內有資料的最早年份是 2016 年，以 2016 年對照 2020 年，從 33.7上升到 33.8，變化 +0.1；依此指標越低越好，屬於退步（變化幅度很小）。注意：最新資料只到 2020 年，較為落後。",
+  "metadata": {
+   "title": "澳洲 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-11",
+  "text": "澳洲（AUS）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 6.41 μg/m³。近 5 年（2018–2023 年），從 6.05 μg/m³上升到 6.41 μg/m³，變化 +0.36 μg/m³；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "澳洲 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-12",
+  "text": "澳洲（AUS）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 4.12 MJ/2017 PPP $。近 5 年（2017–2022 年），從 4.46 MJ/2017 PPP $下降到 4.12 MJ/2017 PPP $，變化 -0.34 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-13",
+  "text": "澳洲（AUS）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 14.1 噸 CO₂e。近 5 年（2019–2024 年），從 16.1 噸 CO₂e下降到 14.1 噸 CO₂e，變化 -2 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-14",
+  "text": "澳洲（AUS）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 45.4%。近 5 年（2019–2024 年），從 40.8%上升到 45.4%，變化 +4.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-15",
+  "text": "澳洲（AUS）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 17.37%。近 5 年（2019–2024 年），從 17.31%上升到 17.37%，變化 +0.06 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "澳洲 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-16",
+  "text": "澳洲（AUS）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 0.85 件。近 5 年（2018–2023 年），從 0.88 件下降到 0.85 件，變化 -0.03 件；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "AUS-17",
+  "text": "澳洲（AUS）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 96.13%。近 5 年（2019–2024 年），從 93.61%上升到 96.13%，變化 +2.52 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "澳洲 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "AUS",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-01",
+  "text": "中國（CHN）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2022 年的 0%。近 5 年（2017–2022 年），從 1.6%下降到 0%，變化 -1.6 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-02",
+  "text": "中國（CHN）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "中國 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-03",
+  "text": "中國（CHN）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 78.02 歲。近 5 年（2019–2024 年），從 77.94 歲上升到 78.02 歲，變化 +0.08 歲；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "中國 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-04",
+  "text": "中國（CHN）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2010 年的 103.46%。近 5 年內有資料的最早年份是 2006 年，以 2006 年對照 2010 年，從 91.68%上升到 103.46%，變化 +11.77 個百分點；依此指標越高越好，屬於改善。注意：最新資料只到 2010 年，較為落後。",
+  "metadata": {
+   "title": "中國 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-05",
+  "text": "中國（CHN）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 26.54%。近 5 年（2019–2024 年），從 24.94%上升到 26.54%，變化 +1.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-06",
+  "text": "中國（CHN）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。世界銀行資料在 2000–2024 年沒有中國這項指標的數值，無法說明現況。",
+  "metadata": {
+   "title": "中國 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-07",
+  "text": "中國（CHN）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 15.2%。近 5 年（2016–2021 年），從 12.6%上升到 15.2%，變化 +2.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-08",
+  "text": "中國（CHN）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 4.59%。近 5 年（2019–2024 年），從 4.56%上升到 4.59%，變化 +0.03 個百分點；依此指標越低越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "中國 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-09",
+  "text": "中國（CHN）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 2.58%。近 5 年（2018–2023 年），從 2.1%上升到 2.58%，變化 +0.47 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-10",
+  "text": "中國（CHN）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2022 年的 36。近 5 年（2017–2022 年），從 39下降到 36，變化 -3；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-11",
+  "text": "中國（CHN）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 31.99 μg/m³。近 5 年（2018–2023 年），從 38.51 μg/m³下降到 31.99 μg/m³，變化 -6.51 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-12",
+  "text": "中國（CHN）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2021 年的 6.3 MJ/2017 PPP $。近 5 年（2016–2021 年），從 6.74 MJ/2017 PPP $下降到 6.3 MJ/2017 PPP $，變化 -0.44 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-13",
+  "text": "中國（CHN）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 9.32 噸 CO₂e。近 5 年（2019–2024 年），從 8.39 噸 CO₂e上升到 9.32 噸 CO₂e，變化 +0.92 噸 CO₂e；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "中國 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-14",
+  "text": "中國（CHN）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 4.8%。近 5 年（2019–2024 年），從 5.4%下降到 4.8%，變化 -0.6 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "中國 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-15",
+  "text": "中國（CHN）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 24.02%。近 5 年（2019–2024 年），從 23.15%上升到 24.02%，變化 +0.87 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-16",
+  "text": "中國（CHN）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2020 年的 0.5 件。近 5 年（2015–2020 年），從 0.66 件下降到 0.5 件，變化 -0.16 件；依此指標越低越好，屬於改善。注意：最新資料只到 2020 年，較為落後。",
+  "metadata": {
+   "title": "中國 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "CHN-17",
+  "text": "中國（CHN）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 92%。近 5 年（2019–2024 年），從 64.08%上升到 92%，變化 +27.92 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "中國 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "CHN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-01",
+  "text": "德國（DEU）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2022 年的 0.7%。近 5 年（2017–2022 年），從 0.2%上升到 0.7%，變化 +0.5 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "德國 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-02",
+  "text": "德國（DEU）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "德國 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-03",
+  "text": "德國（DEU）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 80.79 歲。近 5 年（2019–2024 年），從 81.29 歲下降到 80.79 歲，變化 -0.5 歲；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "德國 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-04",
+  "text": "德國（DEU）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2024 年的 96.84%。近 5 年（2019–2024 年），從 99.63%下降到 96.84%，變化 -2.8 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "德國 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-05",
+  "text": "德國（DEU）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 35.33%。近 5 年（2019–2024 年），從 30.89%上升到 35.33%，變化 +4.44 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-06",
+  "text": "德國（DEU）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 99.92%。近 5 年（2019–2024 年），從 99.91%上升到 99.92%，變化 +0.01 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "德國 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-07",
+  "text": "德國（DEU）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 17.6%。近 5 年（2016–2021 年），從 14.2%上升到 17.6%，變化 +3.4 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-08",
+  "text": "德國（DEU）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 3.4%。近 5 年（2019–2024 年），從 3.16%上升到 3.4%，變化 +0.24 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "德國 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-09",
+  "text": "德國（DEU）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 3.13%。近 5 年（2018–2023 年），從 3.05%上升到 3.13%，變化 +0.08 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-10",
+  "text": "德國（DEU）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2022 年的 33.7。近 5 年（2017–2022 年），從 31.3上升到 33.7，變化 +2.4；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "德國 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-11",
+  "text": "德國（DEU）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 8.81 μg/m³。近 5 年（2018–2023 年），從 12.27 μg/m³下降到 8.81 μg/m³，變化 -3.46 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-12",
+  "text": "德國（DEU）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 2.47 MJ/2017 PPP $。近 5 年（2017–2022 年），從 2.95 MJ/2017 PPP $下降到 2.47 MJ/2017 PPP $，變化 -0.48 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-13",
+  "text": "德國（DEU）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 6.94 噸 CO₂e。近 5 年（2019–2024 年），從 8.38 噸 CO₂e下降到 6.94 噸 CO₂e，變化 -1.44 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-14",
+  "text": "德國（DEU）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 45.4%。近 5 年（2019–2024 年）持平，都是 45.4%。",
+  "metadata": {
+   "title": "德國 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-15",
+  "text": "德國（DEU）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 32.84%。近 5 年（2019–2024 年），從 32.78%上升到 32.84%，變化 +0.06 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "德國 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-16",
+  "text": "德國（DEU）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 0.91 件。近 5 年（2018–2023 年），從 0.95 件下降到 0.91 件，變化 -0.03 件；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "DEU-17",
+  "text": "德國（DEU）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 93.5%。近 5 年（2019–2024 年），從 88.13%上升到 93.5%，變化 +5.37 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "德國 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "DEU",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-01",
+  "text": "法國（FRA）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2023 年的 0.1%。近 5 年（2018–2023 年），從 0%上升到 0.1%，變化 +0.1 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "法國 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-02",
+  "text": "法國（FRA）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "法國 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-03",
+  "text": "法國（FRA）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 82.98 歲。近 5 年（2019–2024 年），從 82.83 歲上升到 82.98 歲，變化 +0.15 歲；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "法國 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-04",
+  "text": "法國（FRA）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2000 年的 92.93%。最新年份之前 5 年內沒有其他年份的資料，無法比較近 5 年變化。注意：最新資料只到 2000 年，較為落後。",
+  "metadata": {
+   "title": "法國 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-05",
+  "text": "法國（FRA）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 36.05%。近 5 年（2019–2024 年），從 39.69%下降到 36.05%，變化 -3.64 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "法國 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-06",
+  "text": "法國（FRA）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 99.71%。近 5 年（2019–2024 年），從 99.38%上升到 99.71%，變化 +0.34 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "法國 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-07",
+  "text": "法國（FRA）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 16.2%。近 5 年（2016–2021 年），從 14.2%上升到 16.2%，變化 +2 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-08",
+  "text": "法國（FRA）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 7.4%。近 5 年（2019–2024 年），從 8.41%下降到 7.4%，變化 -1.01 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-09",
+  "text": "法國（FRA）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 2.18%。近 5 年（2018–2023 年），從 2.2%下降到 2.18%，變化 -0.03 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "法國 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-10",
+  "text": "法國（FRA）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2023 年的 31.8。近 5 年（2018–2023 年），從 32.4下降到 31.8，變化 -0.6；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-11",
+  "text": "法國（FRA）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 8.23 μg/m³。近 5 年（2018–2023 年），從 10.51 μg/m³下降到 8.23 μg/m³，變化 -2.28 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-12",
+  "text": "法國（FRA）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 2.83 MJ/2017 PPP $。近 5 年（2017–2022 年），從 3.46 MJ/2017 PPP $下降到 2.83 MJ/2017 PPP $，變化 -0.63 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-13",
+  "text": "法國（FRA）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 3.99 噸 CO₂e。近 5 年（2019–2024 年），從 4.79 噸 CO₂e下降到 3.99 噸 CO₂e，變化 -0.8 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-14",
+  "text": "法國（FRA）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 49.8%。近 5 年（2019–2024 年），從 48.9%上升到 49.8%，變化 +0.9 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-15",
+  "text": "法國（FRA）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 32.85%。近 5 年（2019–2024 年），從 32%上升到 32.85%，變化 +0.85 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-16",
+  "text": "法國（FRA）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 1.34 件。近 5 年（2018–2023 年），從 1.06 件上升到 1.34 件，變化 +0.27 件；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "法國 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "FRA-17",
+  "text": "法國（FRA）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 88.65%。近 5 年（2019–2024 年），從 83.34%上升到 88.65%，變化 +5.31 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "法國 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "FRA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-01",
+  "text": "英國（GBR）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2021 年的 0.4%。近 5 年（2016–2021 年）持平，都是 0.4%。",
+  "metadata": {
+   "title": "英國 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-02",
+  "text": "英國（GBR）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "英國 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-03",
+  "text": "英國（GBR）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 81.39 歲。近 5 年（2019–2024 年），從 81.37 歲上升到 81.39 歲，變化 +0.02 歲；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "英國 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-04",
+  "text": "英國（GBR）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2024 年的 100.12%。近 5 年（2019–2024 年），從 100.28%下降到 100.12%，變化 -0.16 個百分點；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "英國 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-05",
+  "text": "英國（GBR）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 40.46%。近 5 年（2019–2024 年），從 32%上升到 40.46%，變化 +8.46 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-06",
+  "text": "英國（GBR）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 99.82%。近 5 年（2019–2024 年），從 99.87%下降到 99.82%，變化 -0.05 個百分點；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "英國 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-07",
+  "text": "英國（GBR）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 12.2%。近 5 年（2016–2021 年），從 7.7%上升到 12.2%，變化 +4.5 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-08",
+  "text": "英國（GBR）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 4.36%。近 5 年（2019–2024 年），從 3.66%上升到 4.36%，變化 +0.7 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "英國 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-09",
+  "text": "英國（GBR）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 2.64%。近 5 年（2018–2023 年），從 2.68%下降到 2.64%，變化 -0.05 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "英國 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-10",
+  "text": "英國（GBR）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2021 年的 32.4。近 5 年（2016–2021 年），從 33.1下降到 32.4，變化 -0.7；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-11",
+  "text": "英國（GBR）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 9.46 μg/m³。近 5 年（2018–2023 年），從 10.61 μg/m³下降到 9.46 μg/m³，變化 -1.14 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-12",
+  "text": "英國（GBR）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 2.04 MJ/2017 PPP $。近 5 年（2017–2022 年），從 2.41 MJ/2017 PPP $下降到 2.04 MJ/2017 PPP $，變化 -0.37 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-13",
+  "text": "英國（GBR）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 4.22 噸 CO₂e。近 5 年（2019–2024 年），從 5.39 噸 CO₂e下降到 4.22 噸 CO₂e，變化 -1.17 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-14",
+  "text": "英國（GBR）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 46.8%。近 5 年（2019–2024 年），從 29.2%上升到 46.8%，變化 +17.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-15",
+  "text": "英國（GBR）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 13.5%。近 5 年（2019–2024 年），從 13.24%上升到 13.5%，變化 +0.26 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-16",
+  "text": "英國（GBR）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2021 年的 1.12 件。近 5 年（2016–2021 年），從 1.17 件下降到 1.12 件，變化 -0.05 件；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "GBR-17",
+  "text": "英國（GBR）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 95.47%。近 5 年（2019–2024 年），從 92.52%上升到 95.47%，變化 +2.96 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "英國 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "GBR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-01",
+  "text": "印度（IND）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2023 年的 2.6%。近 5 年內有資料的最早年份是 2022 年，以 2022 年對照 2023 年，從 5.3%下降到 2.6%，變化 -2.7 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-02",
+  "text": "印度（IND）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 9.8%。近 5 年（2019–2024 年），從 11.8%下降到 9.8%，變化 -2 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-03",
+  "text": "印度（IND）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 72.23 歲。近 5 年（2019–2024 年），從 70.75 歲上升到 72.23 歲，變化 +1.49 歲；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-04",
+  "text": "印度（IND）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2024 年的 94.49%。近 5 年（2019–2024 年），從 96.21%下降到 94.49%，變化 -1.72 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "印度 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-05",
+  "text": "印度（IND）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 13.65%。近 5 年（2019–2024 年），從 14.39%下降到 13.65%，變化 -0.74 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "印度 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-06",
+  "text": "印度（IND）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 76.44%。近 5 年（2019–2024 年），從 67.93%上升到 76.44%，變化 +8.51 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-07",
+  "text": "印度（IND）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 34.9%。近 5 年（2016–2021 年），從 33%上升到 34.9%，變化 +1.9 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-08",
+  "text": "印度（IND）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 4.17%。近 5 年（2019–2024 年），從 6.51%下降到 4.17%，變化 -2.34 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-09",
+  "text": "印度（IND）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2022 年的 0.82%。近 5 年（2017–2022 年），從 0.67%上升到 0.82%，變化 +0.15 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-10",
+  "text": "印度（IND）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2023 年的 23。近 5 年內有資料的最早年份是 2022 年，以 2022 年對照 2023 年，從 25.5下降到 23，變化 -2.5；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-11",
+  "text": "印度（IND）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 54.05 μg/m³。近 5 年（2018–2023 年），從 56.68 μg/m³下降到 54.05 μg/m³，變化 -2.63 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-12",
+  "text": "印度（IND）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2021 年的 4.21 MJ/2017 PPP $。近 5 年（2016–2021 年），從 4.54 MJ/2017 PPP $下降到 4.21 MJ/2017 PPP $，變化 -0.33 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-13",
+  "text": "印度（IND）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 2.17 噸 CO₂e。近 5 年（2019–2024 年），從 1.84 噸 CO₂e上升到 2.17 噸 CO₂e，變化 +0.34 噸 CO₂e；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "印度 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-14",
+  "text": "印度（IND）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 0.3%。近 5 年（2019–2024 年），從 0.2%上升到 0.3%，變化 +0.1 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-15",
+  "text": "印度（IND）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 24.44%。近 5 年（2019–2024 年），從 24.22%上升到 24.44%，變化 +0.22 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "印度 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-16",
+  "text": "印度（IND）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2022 年的 2.82 件。近 5 年（2017–2022 年），從 3.08 件下降到 2.82 件，變化 -0.26 件；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "IND-17",
+  "text": "印度（IND）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 64.94%。近 5 年（2019–2024 年），從 29.52%上升到 64.94%，變化 +35.42 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "印度 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "IND",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-01",
+  "text": "日本（JPN）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2020 年的 1.2%。近 5 年（2015–2020 年），從 0.4%上升到 1.2%，變化 +0.8 個百分點；依此指標越低越好，屬於退步。注意：最新資料只到 2020 年，較為落後。",
+  "metadata": {
+   "title": "日本 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-02",
+  "text": "日本（JPN）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "日本 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-03",
+  "text": "日本（JPN）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 84.04 歲。近 5 年（2019–2024 年），從 84.36 歲下降到 84.04 歲，變化 -0.32 歲；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "日本 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-04",
+  "text": "日本（JPN）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。世界銀行資料在 2000–2024 年沒有日本這項指標的數值，無法說明現況。",
+  "metadata": {
+   "title": "日本 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-05",
+  "text": "日本（JPN）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 15.7%。近 5 年（2019–2024 年），從 10.11%上升到 15.7%，變化 +5.59 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-06",
+  "text": "日本（JPN）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 98.73%。近 5 年（2019–2024 年），從 98.55%上升到 98.73%，變化 +0.18 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "日本 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-07",
+  "text": "日本（JPN）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 8.8%。近 5 年（2016–2021 年），從 6.4%上升到 8.8%，變化 +2.4 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-08",
+  "text": "日本（JPN）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年），從 2.35%上升到 2.5%，變化 +0.15 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "日本 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-09",
+  "text": "日本（JPN）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 3.31%。近 5 年（2018–2023 年），從 3.15%上升到 3.31%，變化 +0.16 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-10",
+  "text": "日本（JPN）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2020 年的 32.3。近 5 年（2015–2020 年），從 30.7上升到 32.3，變化 +1.6；依此指標越低越好，屬於退步。注意：最新資料只到 2020 年，較為落後。",
+  "metadata": {
+   "title": "日本 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-11",
+  "text": "日本（JPN）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 11.45 μg/m³。近 5 年（2018–2023 年），從 12.41 μg/m³下降到 11.45 μg/m³，變化 -0.95 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-12",
+  "text": "日本（JPN）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 3.15 MJ/2017 PPP $。近 5 年（2017–2022 年），從 3.44 MJ/2017 PPP $下降到 3.15 MJ/2017 PPP $，變化 -0.29 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-13",
+  "text": "日本（JPN）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 7.84 噸 CO₂e。近 5 年（2019–2024 年），從 8.87 噸 CO₂e下降到 7.84 噸 CO₂e，變化 -1.03 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-14",
+  "text": "日本（JPN）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 13.8%。近 5 年（2019–2024 年），從 8.2%上升到 13.8%，變化 +5.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-15",
+  "text": "日本（JPN）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 68.34%。近 5 年（2019–2024 年），從 68.38%下降到 68.34%，變化 -0.04 個百分點；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "日本 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-16",
+  "text": "日本（JPN）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 0.23 件。近 5 年（2018–2023 年），從 0.26 件下降到 0.23 件，變化 -0.03 件；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "日本 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "JPN-17",
+  "text": "日本（JPN）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 85.54%。近 5 年（2019–2024 年），從 92.73%下降到 85.54%，變化 -7.19 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "日本 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "JPN",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-01",
+  "text": "南韓（KOR）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2021 年的 0.1%。近 5 年（2016–2021 年），從 0.2%下降到 0.1%，變化 -0.1 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-02",
+  "text": "南韓（KOR）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "南韓 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-03",
+  "text": "南韓（KOR）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 83.63 歲。近 5 年（2019–2024 年），從 83.23 歲上升到 83.63 歲，變化 +0.4 歲；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "南韓 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-04",
+  "text": "南韓（KOR）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2024 年的 102.85%。近 5 年（2019–2024 年），從 99.91%上升到 102.85%，變化 +2.95 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-05",
+  "text": "南韓（KOR）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 20%。近 5 年（2019–2024 年），從 16.67%上升到 20%，變化 +3.33 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-06",
+  "text": "南韓（KOR）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 99.28%。近 5 年（2019–2024 年），從 98.89%上升到 99.28%，變化 +0.39 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "南韓 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-07",
+  "text": "南韓（KOR）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 3.6%。近 5 年（2016–2021 年），從 2.6%上升到 3.6%，變化 +1 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-08",
+  "text": "南韓（KOR）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 2.78%。近 5 年（2019–2024 年），從 3.75%下降到 2.78%，變化 -0.96 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-09",
+  "text": "南韓（KOR）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 4.94%。近 5 年（2018–2023 年），從 4.27%上升到 4.94%，變化 +0.67 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-10",
+  "text": "南韓（KOR）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2021 年的 32.9。近 5 年（2016–2021 年），從 35.2下降到 32.9，變化 -2.3；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-11",
+  "text": "南韓（KOR）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 21.89 μg/m³。近 5 年（2018–2023 年），從 21.49 μg/m³上升到 21.89 μg/m³，變化 +0.41 μg/m³；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "南韓 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-12",
+  "text": "南韓（KOR）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 5.11 MJ/2017 PPP $。近 5 年（2017–2022 年），從 5.61 MJ/2017 PPP $下降到 5.11 MJ/2017 PPP $，變化 -0.5 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-13",
+  "text": "南韓（KOR）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 11.36 噸 CO₂e。近 5 年（2019–2024 年），從 12.65 噸 CO₂e下降到 11.36 噸 CO₂e，變化 -1.29 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-14",
+  "text": "南韓（KOR）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 2.2%。近 5 年（2019–2024 年），從 2.4%下降到 2.2%，變化 -0.2 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "南韓 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-15",
+  "text": "南韓（KOR）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 64.37%。近 5 年（2019–2024 年），從 64.61%下降到 64.37%，變化 -0.23 個百分點；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "南韓 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-16",
+  "text": "南韓（KOR）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 0.48 件。近 5 年（2018–2023 年），從 0.6 件下降到 0.48 件，變化 -0.12 件；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "KOR-17",
+  "text": "南韓（KOR）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 97.9%。近 5 年（2019–2024 年），從 96.16%上升到 97.9%，變化 +1.74 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "南韓 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "KOR",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-01",
+  "text": "瑞典（SWE）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2023 年的 0.8%。近 5 年（2018–2023 年），從 0.9%下降到 0.8%，變化 -0.1 個百分點；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-02",
+  "text": "瑞典（SWE）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "瑞典 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-03",
+  "text": "瑞典（SWE）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 84.06 歲。近 5 年（2019–2024 年），從 83.11 歲上升到 84.06 歲，變化 +0.95 歲；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-04",
+  "text": "瑞典（SWE）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2024 年的 99.84%。近 5 年（2019–2024 年），從 98.96%上升到 99.84%，變化 +0.88 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "瑞典 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-05",
+  "text": "瑞典（SWE）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 46.7%。近 5 年（2019–2024 年），從 47.28%下降到 46.7%，變化 -0.57 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "瑞典 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-06",
+  "text": "瑞典（SWE）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 99.76%。近 5 年（2019–2024 年），從 99.7%上升到 99.76%，變化 +0.06 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "瑞典 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-07",
+  "text": "瑞典（SWE）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 57.9%。近 5 年（2016–2021 年），從 50.9%上升到 57.9%，變化 +7 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-08",
+  "text": "瑞典（SWE）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 8.4%。近 5 年（2019–2024 年），從 6.83%上升到 8.4%，變化 +1.57 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "瑞典 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-09",
+  "text": "瑞典（SWE）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 3.64%。近 5 年（2018–2023 年），從 3.36%上升到 3.64%，變化 +0.28 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-10",
+  "text": "瑞典（SWE）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2023 年的 29.3。近 5 年（2018–2023 年），從 30下降到 29.3，變化 -0.7；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-11",
+  "text": "瑞典（SWE）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 5.26 μg/m³。近 5 年（2018–2023 年），從 6.63 μg/m³下降到 5.26 μg/m³，變化 -1.37 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-12",
+  "text": "瑞典（SWE）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 3.24 MJ/2017 PPP $。近 5 年（2017–2022 年），從 3.91 MJ/2017 PPP $下降到 3.24 MJ/2017 PPP $，變化 -0.67 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-13",
+  "text": "瑞典（SWE）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 3.57 噸 CO₂e。近 5 年（2019–2024 年），從 3.84 噸 CO₂e下降到 3.57 噸 CO₂e，變化 -0.27 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-14",
+  "text": "瑞典（SWE）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 16%。近 5 年（2019–2024 年），從 15.4%上升到 16%，變化 +0.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-15",
+  "text": "瑞典（SWE）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 68.59%。近 5 年（2019–2024 年），從 68.61%下降到 68.59%，變化 -0.02 個百分點；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "瑞典 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-16",
+  "text": "瑞典（SWE）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 1.15 件。近 5 年（2018–2023 年），從 1.06 件上升到 1.15 件，變化 +0.09 件；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "瑞典 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "SWE-17",
+  "text": "瑞典（SWE）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 95.53%。近 5 年（2019–2024 年），從 94.49%上升到 95.53%，變化 +1.04 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "瑞典 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "SWE",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-01",
+  "text": "美國（USA）在 SDG 1「消除貧窮」的代表指標是「極端貧窮人口比例（每日生活費低於國際貧窮線）」（世界銀行指標 SI.POV.DDAY，此指標越低越好）。最新資料是 2024 年的 1.1%。近 5 年（2019–2024 年），從 1%上升到 1.1%，變化 +0.1 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "美國 × SDG 1 消除貧窮：極端貧窮人口比例（每日生活費低於國際貧窮線）",
+   "goal": 1,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.DDAY",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-02",
+  "text": "美國（USA）在 SDG 2「消除飢餓」的代表指標是「營養不足人口比例」（世界銀行指標 SN.ITK.DEFC.ZS，此指標越低越好）。最新資料是 2024 年的 2.5%。近 5 年（2019–2024 年）持平，都是 2.5%。",
+  "metadata": {
+   "title": "美國 × SDG 2 消除飢餓：營養不足人口比例",
+   "goal": 2,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-03",
+  "text": "美國（USA）在 SDG 3「健康與福祉」的代表指標是「平均預期壽命」（世界銀行指標 SP.DYN.LE00.IN，此指標越高越好）。最新資料是 2024 年的 78.89 歲。近 5 年（2019–2024 年），從 78.79 歲上升到 78.89 歲，變化 +0.1 歲；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "美國 × SDG 3 健康與福祉：平均預期壽命",
+   "goal": 3,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-04",
+  "text": "美國（USA）在 SDG 4「優質教育」的代表指標是「小學完成率」（世界銀行指標 SE.PRM.CMPT.ZS，此指標越高越好）。最新資料是 2024 年的 96.07%。近 5 年（2019–2024 年），從 100.49%下降到 96.07%，變化 -4.41 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "美國 × SDG 4 優質教育：小學完成率",
+   "goal": 4,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-05",
+  "text": "美國（USA）在 SDG 5「性別平等」的代表指標是「國會女性席次比例」（世界銀行指標 SG.GEN.PARL.ZS，此指標越高越好）。最新資料是 2024 年的 28.74%。近 5 年（2019–2024 年），從 23.43%上升到 28.74%，變化 +5.3 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 5 性別平等：國會女性席次比例",
+   "goal": 5,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-06",
+  "text": "美國（USA）在 SDG 6「淨水與衛生」的代表指標是「可取得安全管理飲用水的人口比例」（世界銀行指標 SH.H2O.SMDW.ZS，此指標越高越好）。最新資料是 2024 年的 97.57%。近 5 年（2019–2024 年），從 97.01%上升到 97.57%，變化 +0.56 個百分點；依此指標越高越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "美國 × SDG 6 淨水與衛生：可取得安全管理飲用水的人口比例",
+   "goal": 6,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-07",
+  "text": "美國（USA）在 SDG 7「可負擔的潔淨能源」的代表指標是「再生能源占最終能源消費比例」（世界銀行指標 EG.FEC.RNEW.ZS，此指標越高越好）。最新資料是 2021 年的 10.9%。近 5 年（2016–2021 年），從 9.3%上升到 10.9%，變化 +1.6 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 7 可負擔的潔淨能源：再生能源占最終能源消費比例",
+   "goal": 7,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-08",
+  "text": "美國（USA）在 SDG 8「就業與經濟成長」的代表指標是「失業率」（世界銀行指標 SL.UEM.TOTL.ZS，此指標越低越好）。最新資料是 2024 年的 4.02%。近 5 年（2019–2024 年），從 3.67%上升到 4.02%，變化 +0.35 個百分點；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "美國 × SDG 8 就業與經濟成長：失業率",
+   "goal": 8,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-09",
+  "text": "美國（USA）在 SDG 9「產業創新與基礎建設」的代表指標是「研發支出占 GDP 比例」（世界銀行指標 GB.XPD.RSDV.GD.ZS，此指標越高越好）。最新資料是 2023 年的 3.44%。近 5 年（2018–2023 年），從 2.99%上升到 3.44%，變化 +0.45 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 9 產業創新與基礎建設：研發支出占 GDP 比例",
+   "goal": 9,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-10",
+  "text": "美國（USA）在 SDG 10「減少不平等」的代表指標是「吉尼係數（越高越不平等）」（世界銀行指標 SI.POV.GINI，此指標越低越好）。最新資料是 2024 年的 41.8。近 5 年（2019–2024 年），從 41.9下降到 41.8，變化 -0.1；依此指標越低越好，屬於改善（變化幅度很小）。",
+  "metadata": {
+   "title": "美國 × SDG 10 減少不平等：吉尼係數（越高越不平等）",
+   "goal": 10,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/SI.POV.GINI",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-11",
+  "text": "美國（USA）在 SDG 11「永續城市與社區」的代表指標是「PM2.5 年平均暴露濃度」（世界銀行指標 EN.ATM.PM25.MC.M3，此指標越低越好）。最新資料是 2023 年的 6.97 μg/m³。近 5 年（2018–2023 年），從 7.76 μg/m³下降到 6.97 μg/m³，變化 -0.79 μg/m³；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 11 永續城市與社區：PM2.5 年平均暴露濃度",
+   "goal": 11,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-12",
+  "text": "美國（USA）在 SDG 12「責任消費與生產」的代表指標是「能源使用強度（每單位 GDP 的初級能源，代理指標）」（世界銀行指標 EG.EGY.PRIM.PP.KD，此指標越低越好）。最新資料是 2022 年的 4.17 MJ/2017 PPP $。近 5 年（2017–2022 年），從 4.63 MJ/2017 PPP $下降到 4.17 MJ/2017 PPP $，變化 -0.46 MJ/2017 PPP $；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 12 責任消費與生產：能源使用強度（每單位 GDP 的初級能源，代理指標）",
+   "goal": 12,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-13",
+  "text": "美國（USA）在 SDG 13「氣候行動」的代表指標是「人均二氧化碳排放量」（世界銀行指標 EN.GHG.CO2.PC.CE.AR5，此指標越低越好）。最新資料是 2024 年的 13.62 噸 CO₂e。近 5 年（2019–2024 年），從 15.04 噸 CO₂e下降到 13.62 噸 CO₂e，變化 -1.42 噸 CO₂e；依此指標越低越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 13 氣候行動：人均二氧化碳排放量",
+   "goal": 13,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/EN.GHG.CO2.PC.CE.AR5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-14",
+  "text": "美國（USA）在 SDG 14「保育海洋生態」的代表指標是「海洋保護區占領海比例」（世界銀行指標 ER.MRN.PTMR.ZS，此指標越高越好）。最新資料是 2024 年的 19%。近 5 年（2019–2024 年），從 41.1%下降到 19%，變化 -22.1 個百分點；依此指標越高越好，屬於退步。",
+  "metadata": {
+   "title": "美國 × SDG 14 保育海洋生態：海洋保護區占領海比例",
+   "goal": 14,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-15",
+  "text": "美國（USA）在 SDG 15「保育陸域生態」的代表指標是「森林覆蓋率」（世界銀行指標 AG.LND.FRST.ZS，此指標越高越好）。最新資料是 2024 年的 33.78%。近 5 年（2019–2024 年），從 33.83%下降到 33.78%，變化 -0.05 個百分點；依此指標越高越好，屬於退步（變化幅度很小）。",
+  "metadata": {
+   "title": "美國 × SDG 15 保育陸域生態：森林覆蓋率",
+   "goal": 15,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-16",
+  "text": "美國（USA）在 SDG 16「和平正義與健全制度」的代表指標是「每十萬人蓄意殺人案件數」（世界銀行指標 VC.IHR.PSRC.P5，此指標越低越好）。最新資料是 2023 年的 5.76 件。近 5 年（2018–2023 年），從 4.89 件上升到 5.76 件，變化 +0.88 件；依此指標越低越好，屬於退步。",
+  "metadata": {
+   "title": "美國 × SDG 16 和平正義與健全制度：每十萬人蓄意殺人案件數",
+   "goal": 16,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ },
+ {
+  "doc_id": "USA-17",
+  "text": "美國（USA）在 SDG 17「夥伴關係」的代表指標是「網路使用人口比例」（世界銀行指標 IT.NET.USER.ZS，此指標越高越好）。最新資料是 2024 年的 94.69%。近 5 年（2019–2024 年），從 89.43%上升到 94.69%，變化 +5.26 個百分點；依此指標越高越好，屬於改善。",
+  "metadata": {
+   "title": "美國 × SDG 17 夥伴關係：網路使用人口比例",
+   "goal": 17,
+   "type": "國家概況",
+   "country": "USA",
+   "source": "World Bank World Development Indicators（本機快照 2026-12-20）",
+   "page": null,
+   "source_url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "date": "2026-12-20",
+   "document_type": "資料範本生成（世界銀行數據，未經 AI）"
+  }
+ }
+]

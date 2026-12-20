@@ -1,0 +1,85 @@
+{
+  "_note": "知識庫國家篇涵蓋的國家（中文名與問題中可能出現的別名）。新增國家：加在這裡，再跑 scripts/build_country_docs.py",
+  "countries": {
+    "USA": {
+      "zh": "美國",
+      "aliases": [
+        "美國",
+        "美利堅",
+        "United States",
+        "USA",
+        "America"
+      ]
+    },
+    "JPN": {
+      "zh": "日本",
+      "aliases": [
+        "日本",
+        "Japan"
+      ]
+    },
+    "KOR": {
+      "zh": "南韓",
+      "aliases": [
+        "南韓",
+        "韓國",
+        "大韓民國",
+        "Korea",
+        "South Korea"
+      ]
+    },
+    "DEU": {
+      "zh": "德國",
+      "aliases": [
+        "德國",
+        "Germany"
+      ]
+    },
+    "FRA": {
+      "zh": "法國",
+      "aliases": [
+        "法國",
+        "France"
+      ]
+    },
+    "GBR": {
+      "zh": "英國",
+      "aliases": [
+        "英國",
+        "United Kingdom",
+        "UK",
+        "Britain"
+      ]
+    },
+    "CHN": {
+      "zh": "中國",
+      "aliases": [
+        "中國",
+        "中國大陸",
+        "China"
+      ]
+    },
+    "IND": {
+      "zh": "印度",
+      "aliases": [
+        "印度",
+        "India"
+      ]
+    },
+    "SWE": {
+      "zh": "瑞典",
+      "aliases": [
+        "瑞典",
+        "Sweden"
+      ]
+    },
+    "AUS": {
+      "zh": "澳洲",
+      "aliases": [
+        "澳洲",
+        "澳大利亞",
+        "Australia"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-20",
+  "dates": {
+    "1": "2026-12-20",
+    "3": "2026-12-20",
+    "7": "2026-12-20",
+    "8": "2026-12-20",
+    "9": "2026-12-20",
+    "10": "2026-12-20",
+    "11": "2026-12-20",
+    "13": "2026-12-20",
+    "14": "2026-12-20",
+    "16": "2026-12-20",
+    "17": "2026-12-20",
+    "2": "2026-12-20",
+    "4": "2026-12-20",
+    "5": "2026-12-20",
+    "6": "2026-12-20",
+    "12": "2026-12-20",
+    "15": "2026-12-20"
+  },
+  "years": [
+    2000,
+    2024
+  ],
+  "indicators": {
+    "1": "SI.POV.DDAY",
+    "2": "SN.ITK.DEFC.ZS",
+    "3": "SP.DYN.LE00.IN",
+    "4": "SE.PRM.CMPT.ZS",
+    "5": "SG.GEN.PARL.ZS",
+    "6": "SH.H2O.SMDW.ZS",
+    "7": "EG.FEC.RNEW.ZS",
+    "8": "SL.UEM.TOTL.ZS",
+    "9": "GB.XPD.RSDV.GD.ZS",
+    "10": "SI.POV.GINI",
+    "11": "EN.ATM.PM25.MC.M3",
+    "12": "EG.EGY.PRIM.PP.KD",
+    "13": "EN.GHG.CO2.PC.CE.AR5",
+    "14": "ER.MRN.PTMR.ZS",
+    "15": "AG.LND.FRST.ZS",
+    "16": "VC.IHR.PSRC.P5",
+    "17": "IT.NET.USER.ZS"
+  },
+  "source": "World Bank World Development Indicators API",
+  "sources": {
+    "2": "World Bank bulk CSV download (Last Updated 2026-12-16)",
+    "4": "World Bank bulk CSV download (Last Updated 2026-12-16)",
+    "5": "World Bank bulk CSV download (Last Updated 2026-12-16)",
+    "6": "World Bank bulk CSV download (Last Updated 2026-12-16)",
+    "12": "World Bank bulk CSV download (Last Updated 2026-12-16)",
+    "15": "World Bank bulk CSV download (Last Updated 2026-12-16)"
+  }
+}
