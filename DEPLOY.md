@@ -34,7 +34,7 @@
 1. 到 share.streamlit.io，用 GitHub 帳號登入
 2. 「Create app」→ 選 repo `seedgs`、branch `main`、Main file `app.py`
 3. App URL 可以自訂，例如 `seedgs`（網址會是 seedgs.streamlit.app）
-4. 打開「Advanced settings」→ Secrets 貼上：
+4. 打開「Advanced settings」→ Python version 選 **3.12**（已測試的版本），Secrets 貼上：
    ```
    GEMINI_API_KEY = "你的金鑰"
    GROQ_API_KEY = "你的 Groq 金鑰"   # 備援：Gemini 額度用完時自動改用 Groq openai/gpt-oss-120b

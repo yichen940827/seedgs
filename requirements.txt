@@ -1,9 +1,11 @@
-streamlit>=1.40
-google-genai>=1.0
-pydantic>=2
-pypdf>=4
-numpy
-pandas
-altair
-requests
-groq>=1.0
+# Python 3.12。下限＝已測試可用的版本（streamlit 1.50 不支援 width="stretch"），上限＝下一個主版本以下，避免雲端自動裝到不相容的新版
+streamlit>=1.68,<2
+google-genai>=1.47,<4
+groq>=1.0,<2
+pydantic>=2.7,<3
+pypdf>=4,<8
+numpy>=1.26,<3
+pandas>=2.2,<4
+altair>=5,<7
+requests>=2.31,<3
+tzdata>=2024.1
