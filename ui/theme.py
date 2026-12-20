@@ -52,8 +52,12 @@ def css() -> str:
     return f"""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap');
-html, body, [class*="st-"], .stMarkdown, .stButton button, input, textarea, select {{
+html, body, .stApp, .stMarkdown, button, input, textarea, select, label, p, li, h1, h2, h3 {{
   font-family: 'Outfit', 'Noto Sans TC', -apple-system, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+}}
+/* Streamlit 圖示是 Material Symbols 字型（文字連字），不能被上面的字型覆蓋，否則會顯示成「arrow_right」 */
+[data-testid="stIconMaterial"], .material-symbols-rounded, [class*="material-symbols"] {{
+  font-family: 'Material Symbols Rounded' !important;
 }}
 .stApp {{ background: {t['paper']}; color: {t['forest_ink']}; }}
 h1, h2, h3 {{ color: {t['forest']}; font-weight: 600; letter-spacing: -0.02em; }}
@@ -73,6 +77,17 @@ h1, h2, h3 {{ color: {t['forest']}; font-weight: 600; letter-spacing: -0.02em; }
 .stButton button[kind="secondary"] {{ background: {t['card']}; border: 1px solid {t['line']}; }}
 .stTextInput input, .stChatInput textarea {{ border-radius: 999px !important; }}
 .stTextInput > div > div {{ border-radius: 999px !important; }}
+
+/* 膠囊／分段按鈕：選中＝森林綠底白字，未選＝淺綠底（用 data-variant／aria-checked 定位，不依賴內部 class） */
+button[data-variant="segmented_control"], button[data-variant="pills"] {{
+  background: {t['leaf_soft']} !important; border-color: {t['line']} !important; color: {t['forest_ink']} !important;
+  border-radius: 999px !important;
+}}
+button[data-variant="segmented_control"][aria-checked="true"], button[data-variant="pills"][aria-checked="true"] {{
+  background: {t['forest']} !important; border-color: {t['forest']} !important; color: #fff !important;
+}}
+button[data-variant][aria-checked="true"] p, button[data-variant][aria-checked="true"] span {{ color: #fff !important; }}
+.st-key-topnav button[data-variant="segmented_control"] {{ margin-right: 6px; padding: 4px 16px; }}
 
 /* 頂部導覽列（固定） */
 .st-key-topnav {{
@@ -136,6 +151,10 @@ h1, h2, h3 {{ color: {t['forest']}; font-weight: 600; letter-spacing: -0.02em; }
   .st-key-sdg_tiles [data-testid="stHorizontalBlock"] {{ flex-wrap: wrap !important; gap: 6px !important; }}
   .st-key-sdg_tiles [data-testid="stColumn"] {{ min-width: calc(33.3% - 6px) !important; flex: 1 1 calc(33.3% - 6px) !important; }}
   .st-key-topnav {{ top: 3.5rem; }}
+  .st-key-topnav [role="radiogroup"], .st-key-topnav [data-testid="stButtonGroup"] {{
+    flex-wrap: wrap !important; row-gap: 6px; overflow: visible !important; }}
+  .st-key-topnav button[data-variant="segmented_control"] {{ padding: 4px 12px; }}
+  .st-key-sdg_tiles [data-testid="stVerticalBlock"] {{ gap: 6px !important; }}
   .sd-logo {{ font-size: 1rem; }}
 }}
 </style>
