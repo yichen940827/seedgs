@@ -1,25 +1,99 @@
-# 🔍 SeeDGs 永續透鏡
+# 🌍 SeeDGs 永續透鏡
 
-**See ＋ SDGs：一句話看懂各國永續發展表現。**
+**See ＋ SDGs：一句話看懂各國永續表現，問聯合國報告怎麼說，再收進自己的永續筆記。**
 
-寫 SDGs 報告時，數據散在世界銀行、聯合國等不同網站，聯合國報告動輒上百頁英文，問 AI 又不知道答案是真是假。SeeDGs 讓你：
+🌐 **網站**：https://seedgs-kujwqvgp4eqf83c3krfjn4.streamlit.app/
+▶️ **Demo 影片（3 分鐘）**：https://youtu.be/M2vcroHzf2k
 
-1. **一句話輸入**：「台灣跟北歐國家比再生能源」→ 自動辨識國家與 SDG 目標（用世界銀行官方清單驗證）
-2. **看對照圖**：17 項 SDG 各有代表指標，數據直接來自世界銀行 API
-3. **讀白話重點**：AI 只能使用圖表上的數字，寫完自動檢查，出現來源以外的數字就重新生成
-4. **追問為什麼**：中文提問 → 翻成英文 → 在聯合國 SDG 報告對應章節中檢索 → 中文回答附頁碼；找不到就說找不到
-5. **下載 CSV**：資料直接帶走做報告
+> 💤 網站 12 小時沒人使用會休眠，打開時按喚醒按鈕，等約 1 分鐘。
 
-## 技術
-Streamlit｜Google Gemini（結構化輸出、文字生成、嵌入）｜世界銀行 World Development Indicators API｜pypdf＋NumPy 向量檢索（RAG）
+---
 
-## 本機執行
+## 🤔 為什麼做這個
+
+寫 SDGs 報告時，最花時間的不是「寫」：
+
+- 📂 **數據散在各處**：世界銀行、聯合國、各國統計，每個網站格式都不一樣
+- 📄 **報告上百頁英文**：想找一段能引用的內容很費力
+- 🤖 **AI 答案不敢引用**：不知道數字是真的還是編的
+
+SeeDGs 的原則是 **AI 負責理解、白話與檢索，程式負責把關**：數字只來自世界銀行，說法只來自聯合國報告，每一句都有出處。
+
+---
+
+## ✨ 三大功能
+
+### 📊 數據透鏡
+1. 🔍 **你想研究什麼？** 用一句話輸入，例如「韓國和德國的女性國會議員比例」
+2. 🤖 AI 解析出國家與 SDG，程式比對**世界銀行官方國家清單**；「韓國」這類有歧義的名稱，讓你自己選
+3. 🎯 **對焦條件**：確認國家、SDG 和年份後才抓數據
+4. 🟩 **深綠數據色帶**：各國最新值與近 5 年變化，依「越高越好／越低越好」判斷進步或退步
+5. 📈 折線圖、完整資料表、CSV 下載
+6. 💡 **AI 解讀**：重點摘要（每個數字都和原始資料比對）、可能原因（標示 AI 推論、未經查證、不含數字）
+
+### 💬 永續問答室
+- 三類推薦問題：🌏 全球趨勢、🏳️ 國家現況、⚖️ 國家比較
+- 從 238 篇知識庫短文中取回最相關的 3 篇，AI **只能根據這些文件回答**
+- 每句話附來源標籤（例如「① 聯合國報告 p.28」），下方「📚 參考來源」列出文件、頁碼與原文連結
+- 程式檢查引用與數字，不通過就重寫一次，仍不通過會標示警告；**找不到就說找不到**
+
+### 🗂️ 我的永續筆記
+- 圖表、AI 重點、AI 推論、問答回答旁都有「📌 收進筆記」
+- 依 17 個 SDG 自動分類，用官方色塊篩選
+- 下載 Markdown（依 SDG 分章節，可直接貼進報告）或 JSON（之後可以匯回）
+
+---
+
+## 📚 知識庫（238 篇一主題短文）
+
+| | 篇數 | 怎麼產生 |
+|---|---|---|
+| 🌏 全球篇 | 68 | 聯合國《SDG 報告 2026》每個 SDG 整理 4 篇（全球現況、落後地區、離 2030 差距、報告建議）；AI 整理後**每句數字對照原文**，對不上就刪除 |
+| 🏳️ 國家篇 | 170 | 10 國（美日韓德法英中印瑞典澳）× 17 SDG，用世界銀行數據套文字範本產生，**不經 AI** |
+
+📈 **評估結果**：9 題全對，包含 3 題應該拒答的問題（詳見 [eval/rag_eval_v3.md](eval/rag_eval_v3.md)）
+
+---
+
+## 🧠 技術
+
+| 類別 | 使用 |
+|---|---|
+| 🖥️ 介面 | Streamlit（部署在 Streamlit Community Cloud） |
+| ✨ 主力模型 | Google Gemini 3.5 Flash-Lite：JSON 結構化輸出、白話重點、知識庫回答 |
+| 🧲 嵌入 | gemini-embedding-001（768 維）＋ NumPy 餘弦相似度 |
+| 🛟 備援模型 | Groq gpt-oss-120b → gpt-oss-20b（Gemini 額度不足時自動接手） |
+| 🌐 數據 | 世界銀行 World Development Indicators（API＋本機快照備援） |
+| 📄 文件 | 聯合國《The Sustainable Development Goals Report 2026》、pypdf |
+| 🧪 測試 | pytest 離線測試（不呼叫任何 API） |
+| 🤝 開發協作 | Claude Code |
+
+---
+
+## 🚀 本機執行
+
 ```bash
+# Python 3.12
 pip install -r requirements.txt
-cp .streamlit/secrets.toml.example .streamlit/secrets.toml   # 填入 GEMINI_API_KEY
-streamlit run app.py
+cp .streamlit/secrets.toml.example .streamlit/secrets.toml   # 填入 GEMINI_API_KEY 和 GROQ_API_KEY
+streamlit run app.py                                          # 開啟 http://localhost:8501
+python -m pytest tests -q                                     # 跑離線測試
 ```
-部署步驟見 [DEPLOY.md](DEPLOY.md)，測試清單見 [TESTS.md](TESTS.md)，AI 協作規則見 [CLAUDE.md](CLAUDE.md)。
 
-## 限制
-台灣不在世界銀行資料庫中，目前無法顯示台灣數據；每項 SDG 目前 1 個代表指標；知識庫目前只有一份聯合國年度報告。
+🔑 金鑰只放在 `.streamlit/secrets.toml`（已列入 .gitignore），**不要寫進程式碼或推上 GitHub**。
+
+📖 更多文件：部署步驟 [DEPLOY.md](DEPLOY.md)｜測試清單 [TESTS.md](TESTS.md)｜AI 協作規則與專案結構 [CLAUDE.md](CLAUDE.md)
+
+---
+
+## ⚠️ 限制
+
+- 🇹🇼 台灣不在世界銀行資料庫中，目前查不到台灣的數據
+- 📏 每個 SDG 只有 1 個代表指標
+- 🏳️ 國家篇只有 10 國，其他國家請用數據透鏡查詢
+- 📝 筆記只保存在這次瀏覽，離開前記得下載
+- 🆓 使用免費 API 額度，用量大時回答可能變慢或改用備援模型
+
+---
+
+👩‍🎓 政治大學「生成式 AI」期末專案｜經濟四 蔡依辰
