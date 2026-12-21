@@ -245,14 +245,19 @@ def on_suggestion(key: str):
 
 # ---------------------------------------------------------------- 頂部導覽列＋跑馬燈
 
+# 按鈕文字：*斜體* 的部分在手機寬度隱藏（只留 emoji＋短名稱：數據／問答／筆記），桌機版用 CSS 改回正體
+NAV_LABELS = {"data": "📊 數據*透鏡*", "qa": "💬 *永續*問答*室*", "notes": "🗂️ *我的永續*筆記"}
+
+
 def nav_label(p: str) -> str:
-    return PAGES[p] + (f" · {len(ss.notes)}" if p == "notes" and ss.notes else "")
+    n = len(ss.notes) if p == "notes" else 0
+    return NAV_LABELS[p] + (f" {ui.count_badge(n)}" if n else "")   # 沒有筆記就不顯示數量
 
 
 with st.container(key="topnav"):
-    c_logo, c_nav = st.columns([1, 2.6], vertical_alignment="center")
-    c_logo.markdown(ui.logo_html(), unsafe_allow_html=True)
-    c_nav.segmented_control("頁面", list(PAGES), key="page", format_func=nav_label, label_visibility="collapsed")
+    st.markdown(ui.logo_html(), unsafe_allow_html=True)              # Logo 獨立一行
+    st.segmented_control("頁面", list(PAGES), key="page", format_func=nav_label, label_visibility="collapsed",
+                         width="stretch")                              # 導覽列撐滿整個寬度
 page = ss.page or ss.last_page          # 再點一次已選的分頁會取消選取，維持在原頁
 ss.last_page = page
 st.markdown(ui.marquee_html(), unsafe_allow_html=True)

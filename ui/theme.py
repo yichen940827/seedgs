@@ -87,7 +87,24 @@ button[data-variant="segmented_control"][aria-checked="true"], button[data-varia
   background: {t['forest']} !important; border-color: {t['forest']} !important; color: #fff !important;
 }}
 button[data-variant][aria-checked="true"] p, button[data-variant][aria-checked="true"] span {{ color: #fff !important; }}
-.st-key-topnav button[data-variant="segmented_control"] {{ margin-right: 6px; padding: 4px 16px; }}
+
+/* 頂部導覽：整排滑軌式分頁（軌道＝stButtonGroup，三顆按鈕平均分配寬度） */
+.st-key-topnav [data-testid="stButtonGroup"] {{ background:{t['leaf_soft']}; border-radius:999px; padding:6px; }}
+.st-key-topnav [role="radiogroup"] {{ display:flex !important; width:100%; gap:6px !important; flex-wrap:nowrap !important; }}
+.st-key-topnav button[data-variant="segmented_control"] {{
+  flex:1 1 0 !important; min-width:0; height:52px; margin:0 !important; padding:0 12px !important;
+  border:none !important; border-radius:999px !important; background:transparent !important;
+  color:{t['forest_ink']} !important; box-shadow:none !important; transition: background .15s, box-shadow .15s;
+}}
+.st-key-topnav button[data-variant="segmented_control"] p {{
+  font-size:1.05rem !important; font-weight:600 !important; color:inherit !important; white-space:nowrap; margin:0;
+}}
+.st-key-topnav button[data-variant="segmented_control"] em {{ font-style:normal; }}
+.st-key-topnav button[data-variant="segmented_control"]:not([aria-checked="true"]):hover {{ background:{t['leaf']} !important; }}
+.st-key-topnav button[data-variant="segmented_control"][aria-checked="true"] {{
+  background:{t['forest']} !important; color:#fff !important; box-shadow:0 4px 14px rgba(31,77,46,.25) !important;
+}}
+.st-key-topnav button[data-variant="segmented_control"][aria-checked="true"] p {{ color:#fff !important; }}
 
 /* 頂部導覽列（固定） */
 .st-key-topnav {{
@@ -99,9 +116,16 @@ button[data-variant][aria-checked="true"] p, button[data-variant][aria-checked="
   background: conic-gradient({", ".join(SDG_COLORS[n] + f" {(n - 1) * 100 / 17:.2f}% {n * 100 / 17:.2f}%" for n in range(1, 18))}); }}
 .sd-logo .wheel::after {{ content:""; display:block; width:12px; height:12px; margin:8px; border-radius:50%; background:{t['paper']}; }}
 
-/* SDG 跑馬燈 */
-.sd-marquee {{ overflow:hidden; height:36px; border-radius:999px; background:{t['card']}; border:1px solid {t['line']}; margin:10px 0 24px; }}
-.sd-marquee .track {{ display:flex; gap:8px; width:max-content; padding:4px; animation: sd-scroll 40s linear infinite; }}
+/* SDG 跑馬燈（低調版）：軌道透明無框、兩端淡出、70 秒一圈 */
+.sd-marquee {{ overflow:hidden; height:40px; background:transparent; border:none; margin:12px 0 24px;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent); }}
+.sd-marquee .track {{ display:flex; width:max-content; padding:4px 0; animation: sd-scroll 70s linear infinite; }}
+.sd-mchip {{ display:inline-flex; align-items:center; gap:8px; height:32px; padding:0 14px 0 5px; margin-right:10px;
+  background:{t['card']}; border:1px solid {t['line']}; border-radius:999px; color:{t['forest_ink']};
+  font-size:.85rem; font-weight:500; white-space:nowrap; }}
+.sd-mchip .num {{ width:22px; height:22px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center;
+  font-size:.72rem; font-weight:700; flex:none; }}
 .sd-marquee:hover .track {{ animation-play-state: paused; }}
 @keyframes sd-scroll {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-50%); }} }}
 @media (prefers-reduced-motion: reduce) {{ .sd-marquee .track {{ animation: none; }} }}
@@ -151,9 +175,10 @@ button[data-variant][aria-checked="true"] p, button[data-variant][aria-checked="
   .st-key-sdg_tiles [data-testid="stHorizontalBlock"] {{ flex-wrap: wrap !important; gap: 6px !important; }}
   .st-key-sdg_tiles [data-testid="stColumn"] {{ min-width: calc(33.3% - 6px) !important; flex: 1 1 calc(33.3% - 6px) !important; }}
   .st-key-topnav {{ top: 3.5rem; }}
-  .st-key-topnav [role="radiogroup"], .st-key-topnav [data-testid="stButtonGroup"] {{
-    flex-wrap: wrap !important; row-gap: 6px; overflow: visible !important; }}
-  .st-key-topnav button[data-variant="segmented_control"] {{ padding: 4px 12px; }}
+  /* 手機：三顆仍同一排，只留 emoji＋短名稱（隱藏 *斜體* 部分） */
+  .st-key-topnav button[data-variant="segmented_control"] {{ height:46px; padding:0 4px !important; }}
+  .st-key-topnav button[data-variant="segmented_control"] p {{ font-size:.9rem !important; }}
+  .st-key-topnav button[data-variant="segmented_control"] em {{ display:none; }}
   .st-key-sdg_tiles [data-testid="stVerticalBlock"] {{ gap: 6px !important; }}
   .sd-logo {{ font-size: 1rem; }}
 }}

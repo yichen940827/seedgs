@@ -24,8 +24,17 @@ def sdg_dot(n: int) -> str:
 
 
 def marquee_html() -> str:
-    chips = "".join(sdg_chip(n, SDG_SHORT[n]) for n in range(1, 18))
-    return f"<div class='sd-marquee' aria-label='聯合國 17 項永續發展目標'><div class='track'>{chips}{chips}</div></div>"
+    """低調版 SDG 跑馬燈：白底細框標籤，左側 22px 官方色圓點內放編號（文字顏色照 text_on 對比規則）。"""
+    chips = "".join(f"<span class='sd-mchip'><span class='num' style='background:{SDG_COLORS[n]};color:{text_on(n)}'>{n}</span>"
+                    f"{esc(SDG_SHORT[n])}</span>" for n in range(1, 18))
+    return (f"<div class='sd-marquee' aria-label='聯合國 17 項永續發展目標'>"
+            f"<div class='track'>{chips}<span aria-hidden='true' style='display:contents'>{chips}</span></div></div>")
+
+
+def count_badge(n: int) -> str:
+    """導覽列的數量徽章：①–⑳，超過用括號。"""
+    circled = "①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳"
+    return circled[n - 1] if 1 <= n <= 20 else f"({n})"
 
 
 def hero_html(before: str, highlight: str, after: str, subtitle: str) -> str:
